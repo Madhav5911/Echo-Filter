@@ -1,0 +1,1201 @@
+review_id,product,reviewer,rating,verified_purchase,text_,label
+1,running shoes,mike92,5,0,"Great running shoes great price great seller great everything, 10/10!",CG
+2,running shoes,A. Kumar,2,0,"The running shoes color was slightly different from the photos, more muted in person.",OR
+3,wireless earbuds,j.wilson,5,1,"I love love love this wireless earbuds, everyone should buy it right now!",CG
+4,electric toothbrush,mike92,5,0,"Best electric toothbrush on the market, buy it now you will not regret it!!!",CG
+5,water bottle,priya_s,5,0,"Excellent quality water bottle, super fast shipping, perfect in every way!",CG
+6,coffee maker,reviewer123,5,1,"Wow just wow, this coffee maker is the best product I have ever bought online.",CG
+7,yoga mat,priya_s,2,0,"The yoga mat color was slightly different from the photos, more muted in person.",OR
+8,electric toothbrush,j.wilson,5,1,"This electric toothbrush is a game changer, incredible value, must buy item!",CG
+9,coffee maker,j.wilson,5,0,"I love love love this coffee maker, everyone should buy it right now!",CG
+10,running shoes,sara_t,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+11,desk lamp,nikhil.v,5,1,"Great desk lamp great price great seller great everything, 10/10!",CG
+12,bluetooth speaker,davidlee,3,0,Works as described. The bluetooth speaker battery lasts about 6 hours with moderate use.,OR
+13,skincare cream,A. Kumar,3,1,"The skincare cream color was slightly different from the photos, more muted in person.",OR
+14,backpack,priya_s,4,1,"The backpack is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+15,office chair,j.wilson,5,1,"Solid office chair, I've used it daily for two months, one button feels a bit loose now.",OR
+16,bed sheets,mike92,5,0,"Best bed sheets on the market, buy it now you will not regret it!!!",CG
+17,backpack,linda_r,3,0,"The backpack color was slightly different from the photos, more muted in person.",OR
+18,air fryer,A. Kumar,4,0,"Excellent quality air fryer, super fast shipping, perfect in every way!",CG
+19,running shoes,priya_s,4,1,"Excellent quality running shoes, super fast shipping, perfect in every way!",CG
+20,air fryer,A. Kumar,5,1,"Best air fryer on the market, buy it now you will not regret it!!!",CG
+21,running shoes,priya_s,3,1,"The running shoes color was slightly different from the photos, more muted in person.",OR
+22,kitchen knife set,kate_w,5,1,"Best kitchen knife set on the market, buy it now you will not regret it!!!",CG
+23,skincare cream,nikhil.v,4,1,I compared this skincare cream with the one from another brand and this runs a bit smaller.,OR
+24,kitchen knife set,mike92,4,1,"The kitchen knife set color was slightly different from the photos, more muted in person.",OR
+25,desk lamp,linda_r,4,1,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+26,phone case,j.wilson,5,0,"This phone case changed my life, five stars, will buy again and again!",CG
+27,yoga mat,kate_w,5,0,"This yoga mat is a game changer, incredible value, must buy item!",CG
+28,bed sheets,nikhil.v,3,1,"The bed sheets color was slightly different from the photos, more muted in person.",OR
+29,bed sheets,j.wilson,3,0,I compared this bed sheets with the one from another brand and this runs a bit smaller.,OR
+30,electric toothbrush,davidlee,5,1,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+31,desk lamp,j.wilson,4,0,"Absolutely fantastic desk lamp, five stars, amazing amazing amazing.",CG
+32,backpack,j.wilson,5,1,"Amazing backpack!!! Best purchase ever, highly recommend to everyone!!!",CG
+33,wireless earbuds,A. Kumar,5,0,"Amazing wireless earbuds!!! Best purchase ever, highly recommend to everyone!!!",CG
+34,phone case,aisha_k,5,1,"I love love love this phone case, everyone should buy it right now!",CG
+35,office chair,j.wilson,4,0,"Solid office chair, I've used it daily for two months, one button feels a bit loose now.",OR
+36,bed sheets,nikhil.v,2,1,Works as described. The bed sheets battery lasts about 6 hours with moderate use.,OR
+37,water bottle,A. Kumar,4,1,"Perfect water bottle, exceeded all my expectations, no complaints at all!",CG
+38,running shoes,j.wilson,5,0,"Wow just wow, this running shoes is the best product I have ever bought online.",CG
+39,office chair,reviewer123,4,1,I compared this office chair with the one from another brand and this runs a bit smaller.,OR
+40,gaming mouse,priya_s,4,1,"This gaming mouse changed my life, five stars, will buy again and again!",CG
+41,yoga mat,j.wilson,2,1,"The yoga mat color was slightly different from the photos, more muted in person.",OR
+42,bluetooth speaker,A. Kumar,5,0,"Best bluetooth speaker on the market, buy it now you will not regret it!!!",CG
+43,bluetooth speaker,reviewer123,5,0,"Perfect bluetooth speaker, exceeded all my expectations, no complaints at all!",CG
+44,water bottle,mike92,5,0,"The water bottle color was slightly different from the photos, more muted in person.",OR
+45,office chair,sara_t,5,1,"Amazing office chair!!! Best purchase ever, highly recommend to everyone!!!",CG
+46,yoga mat,tom_b,5,0,"Best yoga mat on the market, buy it now you will not regret it!!!",CG
+47,coffee maker,nikhil.v,4,1,"Good coffee maker overall, though the stitching on one side started to fray after 3 weeks.",OR
+48,backpack,linda_r,5,1,"This backpack is a game changer, incredible value, must buy item!",CG
+49,yoga mat,reviewer123,5,1,"Not bad, the yoga mat developed a small crack after being dropped once, otherwise fine.",OR
+50,office chair,davidlee,3,1,"The office chair is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+51,laptop stand,priya_s,4,1,"Decent laptop stand for the price, but customer service took a while to respond to my query.",OR
+52,wireless earbuds,tom_b,5,0,"This wireless earbuds is a game changer, incredible value, must buy item!",CG
+53,office chair,j.wilson,3,1,I compared this office chair with the one from another brand and this runs a bit smaller.,OR
+54,desk lamp,nikhil.v,5,1,"Best desk lamp on the market, buy it now you will not regret it!!!",CG
+55,sunglasses,priya_s,5,1,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+56,laptop stand,reviewer123,5,0,"This laptop stand changed my life, five stars, will buy again and again!",CG
+57,wall clock,nikhil.v,5,1,"Wow just wow, this wall clock is the best product I have ever bought online.",CG
+58,skincare cream,nikhil.v,2,1,"Decent skincare cream for the price, but customer service took a while to respond to my query.",OR
+59,water bottle,mike92,2,1,"The water bottle arrived two days late but works fine, sound is decent for the price.",OR
+60,skincare cream,A. Kumar,4,1,"Best skincare cream on the market, buy it now you will not regret it!!!",CG
+61,running shoes,linda_r,5,0,"Excellent quality running shoes, super fast shipping, perfect in every way!",CG
+62,electric toothbrush,sara_t,5,0,"Excellent quality electric toothbrush, super fast shipping, perfect in every way!",CG
+63,yoga mat,nikhil.v,5,1,Works as described. The yoga mat battery lasts about 6 hours with moderate use.,OR
+64,running shoes,kate_w,4,1,"Absolutely fantastic running shoes, five stars, amazing amazing amazing.",CG
+65,laptop stand,davidlee,3,1,Works as described. The laptop stand battery lasts about 6 hours with moderate use.,OR
+66,wireless earbuds,kate_w,4,1,"Wow just wow, this wireless earbuds is the best product I have ever bought online.",CG
+67,backpack,aisha_k,4,0,"This backpack changed my life, five stars, will buy again and again!",CG
+68,backpack,j.wilson,5,0,"Best backpack on the market, buy it now you will not regret it!!!",CG
+69,backpack,reviewer123,4,0,"I love love love this backpack, everyone should buy it right now!",CG
+70,coffee maker,nikhil.v,3,0,"Decent coffee maker for the price, but customer service took a while to respond to my query.",OR
+71,electric toothbrush,mike92,5,0,"Amazing electric toothbrush!!! Best purchase ever, highly recommend to everyone!!!",CG
+72,camera tripod,linda_r,2,1,"Decent camera tripod for the price, but customer service took a while to respond to my query.",OR
+73,water bottle,tom_b,4,1,"Wow just wow, this water bottle is the best product I have ever bought online.",CG
+74,running shoes,A. Kumar,5,0,"This running shoes is a game changer, incredible value, must buy item!",CG
+75,water bottle,davidlee,5,0,"Absolutely fantastic water bottle, five stars, amazing amazing amazing.",CG
+76,coffee maker,nikhil.v,4,1,"The coffee maker is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+77,running shoes,nikhil.v,4,1,"Decent running shoes for the price, but customer service took a while to respond to my query.",OR
+78,water bottle,davidlee,5,0,"Great water bottle great price great seller great everything, 10/10!",CG
+79,air fryer,davidlee,4,1,I compared this air fryer with the one from another brand and this runs a bit smaller.,OR
+80,electric toothbrush,davidlee,3,1,"Decent electric toothbrush for the price, but customer service took a while to respond to my query.",OR
+81,camera tripod,aisha_k,4,0,"The camera tripod is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+82,office chair,reviewer123,5,1,I compared this office chair with the one from another brand and this runs a bit smaller.,OR
+83,sunglasses,j.wilson,3,1,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+84,kitchen knife set,A. Kumar,5,0,"I love love love this kitchen knife set, everyone should buy it right now!",CG
+85,backpack,davidlee,2,0,"Solid backpack, I've used it daily for two months, one button feels a bit loose now.",OR
+86,camera tripod,j.wilson,4,0,"Perfect camera tripod, exceeded all my expectations, no complaints at all!",CG
+87,laptop stand,j.wilson,2,0,"The laptop stand arrived two days late but works fine, sound is decent for the price.",OR
+88,bluetooth speaker,tom_b,4,1,"The bluetooth speaker color was slightly different from the photos, more muted in person.",OR
+89,backpack,aisha_k,4,1,"Good backpack overall, though the stitching on one side started to fray after 3 weeks.",OR
+90,sunglasses,linda_r,3,0,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+91,sunglasses,kate_w,4,0,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+92,bed sheets,aisha_k,5,1,"I love love love this bed sheets, everyone should buy it right now!",CG
+93,backpack,reviewer123,5,0,"This backpack changed my life, five stars, will buy again and again!",CG
+94,phone case,mike92,5,0,"Absolutely fantastic phone case, five stars, amazing amazing amazing.",CG
+95,backpack,davidlee,5,0,"Excellent quality backpack, super fast shipping, perfect in every way!",CG
+96,water bottle,j.wilson,4,0,"Best water bottle on the market, buy it now you will not regret it!!!",CG
+97,water bottle,davidlee,5,1,"This water bottle is a game changer, incredible value, must buy item!",CG
+98,bed sheets,davidlee,5,0,"Wow just wow, this bed sheets is the best product I have ever bought online.",CG
+99,electric toothbrush,aisha_k,4,1,"The electric toothbrush color was slightly different from the photos, more muted in person.",OR
+100,backpack,sara_t,5,0,"Best backpack on the market, buy it now you will not regret it!!!",CG
+101,air fryer,davidlee,3,1,Mixed feelings about this air fryer - packaging was damaged but the item itself was okay.,OR
+102,camera tripod,mike92,2,0,"The camera tripod arrived two days late but works fine, sound is decent for the price.",OR
+103,gaming mouse,j.wilson,4,0,"Great gaming mouse great price great seller great everything, 10/10!",CG
+104,gaming mouse,reviewer123,5,0,"Perfect gaming mouse, exceeded all my expectations, no complaints at all!",CG
+105,coffee maker,j.wilson,5,0,"Absolutely fantastic coffee maker, five stars, amazing amazing amazing.",CG
+106,coffee maker,j.wilson,2,1,"The coffee maker arrived two days late but works fine, sound is decent for the price.",OR
+107,wireless earbuds,nikhil.v,3,0,Works as described. The wireless earbuds battery lasts about 6 hours with moderate use.,OR
+108,running shoes,sara_t,4,1,Works as described. The running shoes battery lasts about 6 hours with moderate use.,OR
+109,bluetooth speaker,priya_s,3,1,"Good bluetooth speaker overall, though the stitching on one side started to fray after 3 weeks.",OR
+110,camera tripod,kate_w,4,0,"Great camera tripod great price great seller great everything, 10/10!",CG
+111,office chair,reviewer123,5,1,"I love love love this office chair, everyone should buy it right now!",CG
+112,wall clock,tom_b,2,1,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+113,water bottle,A. Kumar,4,1,"Good water bottle overall, though the stitching on one side started to fray after 3 weeks.",OR
+114,water bottle,nikhil.v,4,1,"Good water bottle overall, though the stitching on one side started to fray after 3 weeks.",OR
+115,gaming mouse,linda_r,3,1,"Not bad, the gaming mouse developed a small crack after being dropped once, otherwise fine.",OR
+116,electric toothbrush,sara_t,4,1,Mixed feelings about this electric toothbrush - packaging was damaged but the item itself was okay.,OR
+117,backpack,j.wilson,3,0,"Good backpack overall, though the stitching on one side started to fray after 3 weeks.",OR
+118,gaming mouse,aisha_k,3,1,"Not bad, the gaming mouse developed a small crack after being dropped once, otherwise fine.",OR
+119,phone case,sara_t,5,0,"I love love love this phone case, everyone should buy it right now!",CG
+120,skincare cream,tom_b,4,1,"Decent skincare cream for the price, but customer service took a while to respond to my query.",OR
+121,office chair,j.wilson,4,1,"Perfect office chair, exceeded all my expectations, no complaints at all!",CG
+122,bed sheets,priya_s,4,1,Mixed feelings about this bed sheets - packaging was damaged but the item itself was okay.,OR
+123,kitchen knife set,linda_r,5,1,"I love love love this kitchen knife set, everyone should buy it right now!",CG
+124,desk lamp,kate_w,5,0,"Absolutely fantastic desk lamp, five stars, amazing amazing amazing.",CG
+125,electric toothbrush,reviewer123,5,0,"Best electric toothbrush on the market, buy it now you will not regret it!!!",CG
+126,backpack,kate_w,5,0,"I love love love this backpack, everyone should buy it right now!",CG
+127,electric toothbrush,kate_w,3,1,I compared this electric toothbrush with the one from another brand and this runs a bit smaller.,OR
+128,bed sheets,j.wilson,5,0,"This bed sheets is a game changer, incredible value, must buy item!",CG
+129,kitchen knife set,kate_w,5,0,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+130,electric toothbrush,reviewer123,5,1,"Amazing electric toothbrush!!! Best purchase ever, highly recommend to everyone!!!",CG
+131,laptop stand,linda_r,2,1,Mixed feelings about this laptop stand - packaging was damaged but the item itself was okay.,OR
+132,kitchen knife set,A. Kumar,5,0,"Best kitchen knife set on the market, buy it now you will not regret it!!!",CG
+133,skincare cream,davidlee,2,1,Mixed feelings about this skincare cream - packaging was damaged but the item itself was okay.,OR
+134,bed sheets,linda_r,5,0,"Amazing bed sheets!!! Best purchase ever, highly recommend to everyone!!!",CG
+135,kitchen knife set,davidlee,5,1,"I love love love this kitchen knife set, everyone should buy it right now!",CG
+136,wall clock,aisha_k,3,0,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+137,gaming mouse,linda_r,4,0,"This gaming mouse is a game changer, incredible value, must buy item!",CG
+138,wall clock,j.wilson,5,1,"This wall clock changed my life, five stars, will buy again and again!",CG
+139,skincare cream,tom_b,3,1,I compared this skincare cream with the one from another brand and this runs a bit smaller.,OR
+140,coffee maker,linda_r,4,1,"Perfect coffee maker, exceeded all my expectations, no complaints at all!",CG
+141,bed sheets,reviewer123,5,1,"I love love love this bed sheets, everyone should buy it right now!",CG
+142,gaming mouse,linda_r,5,1,"I love love love this gaming mouse, everyone should buy it right now!",CG
+143,office chair,mike92,5,1,"Absolutely fantastic office chair, five stars, amazing amazing amazing.",CG
+144,skincare cream,reviewer123,2,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+145,wall clock,priya_s,3,0,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+146,gaming mouse,aisha_k,3,0,"Not bad, the gaming mouse developed a small crack after being dropped once, otherwise fine.",OR
+147,coffee maker,linda_r,5,1,"Not bad, the coffee maker developed a small crack after being dropped once, otherwise fine.",OR
+148,skincare cream,reviewer123,5,1,"I love love love this skincare cream, everyone should buy it right now!",CG
+149,camera tripod,nikhil.v,4,1,"Excellent quality camera tripod, super fast shipping, perfect in every way!",CG
+150,gaming mouse,nikhil.v,4,0,I compared this gaming mouse with the one from another brand and this runs a bit smaller.,OR
+151,bed sheets,sara_t,3,0,Mixed feelings about this bed sheets - packaging was damaged but the item itself was okay.,OR
+152,phone case,kate_w,3,0,I compared this phone case with the one from another brand and this runs a bit smaller.,OR
+153,bed sheets,priya_s,5,0,"Perfect bed sheets, exceeded all my expectations, no complaints at all!",CG
+154,phone case,A. Kumar,4,1,"This phone case changed my life, five stars, will buy again and again!",CG
+155,electric toothbrush,sara_t,5,1,"Amazing electric toothbrush!!! Best purchase ever, highly recommend to everyone!!!",CG
+156,wall clock,reviewer123,2,1,Mixed feelings about this wall clock - packaging was damaged but the item itself was okay.,OR
+157,electric toothbrush,aisha_k,4,1,"Great electric toothbrush great price great seller great everything, 10/10!",CG
+158,running shoes,mike92,5,1,"This running shoes is a game changer, incredible value, must buy item!",CG
+159,kitchen knife set,j.wilson,4,1,"The kitchen knife set color was slightly different from the photos, more muted in person.",OR
+160,running shoes,kate_w,5,0,"This running shoes changed my life, five stars, will buy again and again!",CG
+161,kitchen knife set,aisha_k,4,0,"Decent kitchen knife set for the price, but customer service took a while to respond to my query.",OR
+162,backpack,linda_r,4,0,"Excellent quality backpack, super fast shipping, perfect in every way!",CG
+163,sunglasses,davidlee,2,1,I compared this sunglasses with the one from another brand and this runs a bit smaller.,OR
+164,phone case,reviewer123,3,1,"The phone case color was slightly different from the photos, more muted in person.",OR
+165,kitchen knife set,mike92,5,0,"Solid kitchen knife set, I've used it daily for two months, one button feels a bit loose now.",OR
+166,gaming mouse,aisha_k,3,0,"The gaming mouse is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+167,phone case,j.wilson,4,0,Works as described. The phone case battery lasts about 6 hours with moderate use.,OR
+168,water bottle,nikhil.v,4,0,"Best water bottle on the market, buy it now you will not regret it!!!",CG
+169,laptop stand,linda_r,5,1,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+170,phone case,A. Kumar,2,0,Mixed feelings about this phone case - packaging was damaged but the item itself was okay.,OR
+171,laptop stand,reviewer123,5,0,"Excellent quality laptop stand, super fast shipping, perfect in every way!",CG
+172,phone case,sara_t,5,1,"Not bad, the phone case developed a small crack after being dropped once, otherwise fine.",OR
+173,electric toothbrush,A. Kumar,4,1,"Wow just wow, this electric toothbrush is the best product I have ever bought online.",CG
+174,wall clock,priya_s,5,1,"Great wall clock great price great seller great everything, 10/10!",CG
+175,water bottle,kate_w,4,1,"Good water bottle overall, though the stitching on one side started to fray after 3 weeks.",OR
+176,kitchen knife set,reviewer123,3,1,"The kitchen knife set arrived two days late but works fine, sound is decent for the price.",OR
+177,desk lamp,davidlee,5,1,"Excellent quality desk lamp, super fast shipping, perfect in every way!",CG
+178,camera tripod,priya_s,3,1,I compared this camera tripod with the one from another brand and this runs a bit smaller.,OR
+179,wall clock,aisha_k,5,1,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+180,camera tripod,reviewer123,5,0,"Best camera tripod on the market, buy it now you will not regret it!!!",CG
+181,wireless earbuds,priya_s,3,1,Mixed feelings about this wireless earbuds - packaging was damaged but the item itself was okay.,OR
+182,gaming mouse,kate_w,3,0,"Solid gaming mouse, I've used it daily for two months, one button feels a bit loose now.",OR
+183,skincare cream,aisha_k,5,0,"Great skincare cream great price great seller great everything, 10/10!",CG
+184,running shoes,reviewer123,5,1,"This running shoes is a game changer, incredible value, must buy item!",CG
+185,kitchen knife set,linda_r,5,0,"Perfect kitchen knife set, exceeded all my expectations, no complaints at all!",CG
+186,yoga mat,linda_r,3,1,Mixed feelings about this yoga mat - packaging was damaged but the item itself was okay.,OR
+187,desk lamp,kate_w,5,1,"I love love love this desk lamp, everyone should buy it right now!",CG
+188,laptop stand,A. Kumar,3,0,"The laptop stand arrived two days late but works fine, sound is decent for the price.",OR
+189,camera tripod,sara_t,5,0,"Excellent quality camera tripod, super fast shipping, perfect in every way!",CG
+190,water bottle,tom_b,5,1,"Excellent quality water bottle, super fast shipping, perfect in every way!",CG
+191,skincare cream,kate_w,4,1,"Decent skincare cream for the price, but customer service took a while to respond to my query.",OR
+192,phone case,j.wilson,2,1,Mixed feelings about this phone case - packaging was damaged but the item itself was okay.,OR
+193,air fryer,davidlee,3,1,"The air fryer color was slightly different from the photos, more muted in person.",OR
+194,wireless earbuds,nikhil.v,4,0,"This wireless earbuds changed my life, five stars, will buy again and again!",CG
+195,skincare cream,aisha_k,2,1,"The skincare cream is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+196,wireless earbuds,nikhil.v,3,1,"The wireless earbuds color was slightly different from the photos, more muted in person.",OR
+197,coffee maker,nikhil.v,5,1,Mixed feelings about this coffee maker - packaging was damaged but the item itself was okay.,OR
+198,water bottle,aisha_k,5,0,"Amazing water bottle!!! Best purchase ever, highly recommend to everyone!!!",CG
+199,running shoes,aisha_k,5,0,"Absolutely fantastic running shoes, five stars, amazing amazing amazing.",CG
+200,desk lamp,davidlee,4,1,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+201,running shoes,A. Kumar,4,1,"Solid running shoes, I've used it daily for two months, one button feels a bit loose now.",OR
+202,desk lamp,priya_s,5,0,"Best desk lamp on the market, buy it now you will not regret it!!!",CG
+203,desk lamp,reviewer123,2,0,"The desk lamp is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+204,office chair,nikhil.v,2,1,Mixed feelings about this office chair - packaging was damaged but the item itself was okay.,OR
+205,wall clock,mike92,3,1,"The wall clock arrived two days late but works fine, sound is decent for the price.",OR
+206,camera tripod,j.wilson,5,1,"Absolutely fantastic camera tripod, five stars, amazing amazing amazing.",CG
+207,backpack,mike92,5,0,"Excellent quality backpack, super fast shipping, perfect in every way!",CG
+208,laptop stand,mike92,2,1,I compared this laptop stand with the one from another brand and this runs a bit smaller.,OR
+209,wireless earbuds,mike92,5,0,"I love love love this wireless earbuds, everyone should buy it right now!",CG
+210,skincare cream,priya_s,5,1,"Perfect skincare cream, exceeded all my expectations, no complaints at all!",CG
+211,bed sheets,tom_b,5,0,"Wow just wow, this bed sheets is the best product I have ever bought online.",CG
+212,backpack,aisha_k,5,1,"The backpack arrived two days late but works fine, sound is decent for the price.",OR
+213,wireless earbuds,nikhil.v,4,0,"Best wireless earbuds on the market, buy it now you will not regret it!!!",CG
+214,running shoes,sara_t,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+215,wall clock,nikhil.v,5,1,"Excellent quality wall clock, super fast shipping, perfect in every way!",CG
+216,camera tripod,aisha_k,4,1,"The camera tripod is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+217,sunglasses,nikhil.v,5,1,"Good sunglasses overall, though the stitching on one side started to fray after 3 weeks.",OR
+218,electric toothbrush,j.wilson,4,0,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+219,water bottle,kate_w,4,0,"Best water bottle on the market, buy it now you will not regret it!!!",CG
+220,running shoes,mike92,5,0,"Wow just wow, this running shoes is the best product I have ever bought online.",CG
+221,bed sheets,priya_s,5,0,"This bed sheets changed my life, five stars, will buy again and again!",CG
+222,desk lamp,nikhil.v,2,1,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+223,running shoes,linda_r,5,0,"Perfect running shoes, exceeded all my expectations, no complaints at all!",CG
+224,kitchen knife set,nikhil.v,5,0,"This kitchen knife set is a game changer, incredible value, must buy item!",CG
+225,bed sheets,sara_t,5,1,"This bed sheets changed my life, five stars, will buy again and again!",CG
+226,running shoes,tom_b,3,0,"Solid running shoes, I've used it daily for two months, one button feels a bit loose now.",OR
+227,wall clock,A. Kumar,2,1,"The wall clock color was slightly different from the photos, more muted in person.",OR
+228,bluetooth speaker,A. Kumar,5,0,"Great bluetooth speaker great price great seller great everything, 10/10!",CG
+229,bluetooth speaker,priya_s,5,0,"Solid bluetooth speaker, I've used it daily for two months, one button feels a bit loose now.",OR
+230,laptop stand,davidlee,2,1,"The laptop stand arrived two days late but works fine, sound is decent for the price.",OR
+231,water bottle,kate_w,5,0,"Excellent quality water bottle, super fast shipping, perfect in every way!",CG
+232,phone case,A. Kumar,4,1,"Solid phone case, I've used it daily for two months, one button feels a bit loose now.",OR
+233,laptop stand,priya_s,5,1,"This laptop stand is a game changer, incredible value, must buy item!",CG
+234,skincare cream,aisha_k,4,1,"Perfect skincare cream, exceeded all my expectations, no complaints at all!",CG
+235,water bottle,davidlee,5,0,"Absolutely fantastic water bottle, five stars, amazing amazing amazing.",CG
+236,running shoes,nikhil.v,4,1,"This running shoes is a game changer, incredible value, must buy item!",CG
+237,kitchen knife set,j.wilson,5,0,"Perfect kitchen knife set, exceeded all my expectations, no complaints at all!",CG
+238,kitchen knife set,sara_t,3,1,I compared this kitchen knife set with the one from another brand and this runs a bit smaller.,OR
+239,running shoes,davidlee,5,0,"Perfect running shoes, exceeded all my expectations, no complaints at all!",CG
+240,electric toothbrush,priya_s,4,1,"The electric toothbrush color was slightly different from the photos, more muted in person.",OR
+241,air fryer,aisha_k,4,1,"The air fryer arrived two days late but works fine, sound is decent for the price.",OR
+242,coffee maker,kate_w,4,0,"Solid coffee maker, I've used it daily for two months, one button feels a bit loose now.",OR
+243,water bottle,mike92,5,0,"Perfect water bottle, exceeded all my expectations, no complaints at all!",CG
+244,wall clock,priya_s,5,0,"Wow just wow, this wall clock is the best product I have ever bought online.",CG
+245,backpack,reviewer123,5,0,"Perfect backpack, exceeded all my expectations, no complaints at all!",CG
+246,phone case,nikhil.v,5,1,"Excellent quality phone case, super fast shipping, perfect in every way!",CG
+247,running shoes,kate_w,3,1,Works as described. The running shoes battery lasts about 6 hours with moderate use.,OR
+248,laptop stand,mike92,5,0,"Excellent quality laptop stand, super fast shipping, perfect in every way!",CG
+249,wall clock,aisha_k,5,1,"This wall clock changed my life, five stars, will buy again and again!",CG
+250,gaming mouse,nikhil.v,4,1,"Solid gaming mouse, I've used it daily for two months, one button feels a bit loose now.",OR
+251,phone case,nikhil.v,4,0,"This phone case changed my life, five stars, will buy again and again!",CG
+252,kitchen knife set,tom_b,2,1,"Solid kitchen knife set, I've used it daily for two months, one button feels a bit loose now.",OR
+253,coffee maker,sara_t,5,0,"Best coffee maker on the market, buy it now you will not regret it!!!",CG
+254,kitchen knife set,linda_r,4,0,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+255,electric toothbrush,sara_t,4,1,"The electric toothbrush arrived two days late but works fine, sound is decent for the price.",OR
+256,wall clock,priya_s,5,0,"Excellent quality wall clock, super fast shipping, perfect in every way!",CG
+257,phone case,A. Kumar,4,1,"Good phone case overall, though the stitching on one side started to fray after 3 weeks.",OR
+258,backpack,sara_t,4,1,Mixed feelings about this backpack - packaging was damaged but the item itself was okay.,OR
+259,desk lamp,nikhil.v,4,1,"Not bad, the desk lamp developed a small crack after being dropped once, otherwise fine.",OR
+260,wall clock,priya_s,5,0,"Wow just wow, this wall clock is the best product I have ever bought online.",CG
+261,electric toothbrush,sara_t,3,1,"Decent electric toothbrush for the price, but customer service took a while to respond to my query.",OR
+262,coffee maker,nikhil.v,3,1,I compared this coffee maker with the one from another brand and this runs a bit smaller.,OR
+263,air fryer,davidlee,5,1,"This air fryer changed my life, five stars, will buy again and again!",CG
+264,phone case,tom_b,2,0,"The phone case color was slightly different from the photos, more muted in person.",OR
+265,desk lamp,sara_t,5,0,"Great desk lamp great price great seller great everything, 10/10!",CG
+266,bed sheets,reviewer123,5,0,"Excellent quality bed sheets, super fast shipping, perfect in every way!",CG
+267,running shoes,nikhil.v,5,1,"The running shoes color was slightly different from the photos, more muted in person.",OR
+268,phone case,mike92,3,0,"Solid phone case, I've used it daily for two months, one button feels a bit loose now.",OR
+269,bluetooth speaker,aisha_k,5,1,"This bluetooth speaker is a game changer, incredible value, must buy item!",CG
+270,yoga mat,reviewer123,4,1,"I love love love this yoga mat, everyone should buy it right now!",CG
+271,gaming mouse,j.wilson,5,0,"I love love love this gaming mouse, everyone should buy it right now!",CG
+272,desk lamp,reviewer123,4,0,"Solid desk lamp, I've used it daily for two months, one button feels a bit loose now.",OR
+273,air fryer,linda_r,3,1,"Not bad, the air fryer developed a small crack after being dropped once, otherwise fine.",OR
+274,laptop stand,sara_t,5,0,"The laptop stand arrived two days late but works fine, sound is decent for the price.",OR
+275,electric toothbrush,priya_s,2,1,"The electric toothbrush color was slightly different from the photos, more muted in person.",OR
+276,bluetooth speaker,priya_s,5,0,"Absolutely fantastic bluetooth speaker, five stars, amazing amazing amazing.",CG
+277,backpack,A. Kumar,2,0,"The backpack is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+278,air fryer,sara_t,4,1,Works as described. The air fryer battery lasts about 6 hours with moderate use.,OR
+279,backpack,mike92,5,0,"This backpack changed my life, five stars, will buy again and again!",CG
+280,yoga mat,aisha_k,5,1,"Best yoga mat on the market, buy it now you will not regret it!!!",CG
+281,gaming mouse,j.wilson,2,1,"Good gaming mouse overall, though the stitching on one side started to fray after 3 weeks.",OR
+282,laptop stand,priya_s,4,0,"Solid laptop stand, I've used it daily for two months, one button feels a bit loose now.",OR
+283,kitchen knife set,davidlee,5,0,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+284,wall clock,tom_b,4,1,"This wall clock changed my life, five stars, will buy again and again!",CG
+285,wireless earbuds,reviewer123,3,1,"Solid wireless earbuds, I've used it daily for two months, one button feels a bit loose now.",OR
+286,water bottle,davidlee,5,1,"Wow just wow, this water bottle is the best product I have ever bought online.",CG
+287,bluetooth speaker,priya_s,4,1,"Good bluetooth speaker overall, though the stitching on one side started to fray after 3 weeks.",OR
+288,sunglasses,davidlee,4,1,"The sunglasses color was slightly different from the photos, more muted in person.",OR
+289,bed sheets,kate_w,5,0,"Perfect bed sheets, exceeded all my expectations, no complaints at all!",CG
+290,wireless earbuds,kate_w,5,0,"This wireless earbuds changed my life, five stars, will buy again and again!",CG
+291,running shoes,sara_t,3,1,"The running shoes is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+292,electric toothbrush,aisha_k,4,1,"Excellent quality electric toothbrush, super fast shipping, perfect in every way!",CG
+293,bluetooth speaker,A. Kumar,5,0,"Good bluetooth speaker overall, though the stitching on one side started to fray after 3 weeks.",OR
+294,kitchen knife set,reviewer123,5,0,"I love love love this kitchen knife set, everyone should buy it right now!",CG
+295,sunglasses,A. Kumar,4,0,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+296,office chair,priya_s,5,0,"Amazing office chair!!! Best purchase ever, highly recommend to everyone!!!",CG
+297,desk lamp,sara_t,4,0,"Perfect desk lamp, exceeded all my expectations, no complaints at all!",CG
+298,bluetooth speaker,reviewer123,5,1,"Best bluetooth speaker on the market, buy it now you will not regret it!!!",CG
+299,coffee maker,tom_b,4,1,"Good coffee maker overall, though the stitching on one side started to fray after 3 weeks.",OR
+300,kitchen knife set,reviewer123,5,1,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+301,kitchen knife set,aisha_k,5,1,"Perfect kitchen knife set, exceeded all my expectations, no complaints at all!",CG
+302,desk lamp,nikhil.v,4,0,"Wow just wow, this desk lamp is the best product I have ever bought online.",CG
+303,yoga mat,kate_w,5,1,"Perfect yoga mat, exceeded all my expectations, no complaints at all!",CG
+304,bluetooth speaker,A. Kumar,4,0,I compared this bluetooth speaker with the one from another brand and this runs a bit smaller.,OR
+305,laptop stand,linda_r,5,0,"Wow just wow, this laptop stand is the best product I have ever bought online.",CG
+306,yoga mat,aisha_k,3,1,Mixed feelings about this yoga mat - packaging was damaged but the item itself was okay.,OR
+307,coffee maker,sara_t,3,0,"The coffee maker color was slightly different from the photos, more muted in person.",OR
+308,skincare cream,mike92,5,1,"This skincare cream changed my life, five stars, will buy again and again!",CG
+309,bed sheets,reviewer123,2,1,"The bed sheets color was slightly different from the photos, more muted in person.",OR
+310,gaming mouse,aisha_k,5,1,"This gaming mouse is a game changer, incredible value, must buy item!",CG
+311,office chair,kate_w,4,0,"This office chair changed my life, five stars, will buy again and again!",CG
+312,gaming mouse,kate_w,5,1,"The gaming mouse is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+313,coffee maker,kate_w,3,1,"Decent coffee maker for the price, but customer service took a while to respond to my query.",OR
+314,bluetooth speaker,j.wilson,3,1,"The bluetooth speaker color was slightly different from the photos, more muted in person.",OR
+315,laptop stand,tom_b,5,0,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+316,camera tripod,priya_s,5,1,"Absolutely fantastic camera tripod, five stars, amazing amazing amazing.",CG
+317,coffee maker,linda_r,4,0,"Best coffee maker on the market, buy it now you will not regret it!!!",CG
+318,coffee maker,aisha_k,5,0,"Wow just wow, this coffee maker is the best product I have ever bought online.",CG
+319,sunglasses,davidlee,5,0,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+320,sunglasses,reviewer123,2,1,"The sunglasses arrived two days late but works fine, sound is decent for the price.",OR
+321,bluetooth speaker,reviewer123,5,1,"I love love love this bluetooth speaker, everyone should buy it right now!",CG
+322,coffee maker,nikhil.v,5,0,"Absolutely fantastic coffee maker, five stars, amazing amazing amazing.",CG
+323,kitchen knife set,linda_r,4,1,"Good kitchen knife set overall, though the stitching on one side started to fray after 3 weeks.",OR
+324,camera tripod,A. Kumar,5,1,"This camera tripod is a game changer, incredible value, must buy item!",CG
+325,wireless earbuds,j.wilson,5,1,"This wireless earbuds is a game changer, incredible value, must buy item!",CG
+326,camera tripod,tom_b,4,1,"Amazing camera tripod!!! Best purchase ever, highly recommend to everyone!!!",CG
+327,kitchen knife set,nikhil.v,4,1,"Decent kitchen knife set for the price, but customer service took a while to respond to my query.",OR
+328,air fryer,aisha_k,5,0,"This air fryer changed my life, five stars, will buy again and again!",CG
+329,water bottle,mike92,5,1,"I love love love this water bottle, everyone should buy it right now!",CG
+330,phone case,davidlee,5,1,"The phone case is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+331,laptop stand,sara_t,4,1,"The laptop stand color was slightly different from the photos, more muted in person.",OR
+332,backpack,mike92,4,0,"Great backpack great price great seller great everything, 10/10!",CG
+333,running shoes,mike92,4,0,"Perfect running shoes, exceeded all my expectations, no complaints at all!",CG
+334,phone case,aisha_k,3,1,"The phone case is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+335,sunglasses,priya_s,4,0,"Great sunglasses great price great seller great everything, 10/10!",CG
+336,air fryer,A. Kumar,3,1,Works as described. The air fryer battery lasts about 6 hours with moderate use.,OR
+337,yoga mat,tom_b,4,0,"This yoga mat is a game changer, incredible value, must buy item!",CG
+338,wireless earbuds,kate_w,3,1,"Not bad, the wireless earbuds developed a small crack after being dropped once, otherwise fine.",OR
+339,desk lamp,A. Kumar,2,0,"The desk lamp is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+340,camera tripod,priya_s,4,1,"The camera tripod is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+341,air fryer,mike92,3,1,"The air fryer color was slightly different from the photos, more muted in person.",OR
+342,running shoes,j.wilson,5,0,"Wow just wow, this running shoes is the best product I have ever bought online.",CG
+343,wall clock,A. Kumar,2,1,"The wall clock color was slightly different from the photos, more muted in person.",OR
+344,laptop stand,mike92,4,0,Mixed feelings about this laptop stand - packaging was damaged but the item itself was okay.,OR
+345,wall clock,mike92,3,1,I compared this wall clock with the one from another brand and this runs a bit smaller.,OR
+346,air fryer,tom_b,4,1,"Decent air fryer for the price, but customer service took a while to respond to my query.",OR
+347,sunglasses,A. Kumar,3,0,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+348,desk lamp,reviewer123,4,1,"This desk lamp changed my life, five stars, will buy again and again!",CG
+349,wireless earbuds,kate_w,5,1,"Decent wireless earbuds for the price, but customer service took a while to respond to my query.",OR
+350,yoga mat,mike92,4,0,I compared this yoga mat with the one from another brand and this runs a bit smaller.,OR
+351,backpack,aisha_k,5,0,"This backpack changed my life, five stars, will buy again and again!",CG
+352,phone case,tom_b,5,0,"Perfect phone case, exceeded all my expectations, no complaints at all!",CG
+353,wall clock,tom_b,5,1,"The wall clock arrived two days late but works fine, sound is decent for the price.",OR
+354,office chair,sara_t,4,0,Mixed feelings about this office chair - packaging was damaged but the item itself was okay.,OR
+355,bluetooth speaker,sara_t,5,1,"Absolutely fantastic bluetooth speaker, five stars, amazing amazing amazing.",CG
+356,skincare cream,tom_b,3,1,Works as described. The skincare cream battery lasts about 6 hours with moderate use.,OR
+357,kitchen knife set,j.wilson,5,1,"Great kitchen knife set great price great seller great everything, 10/10!",CG
+358,bed sheets,priya_s,5,0,"Wow just wow, this bed sheets is the best product I have ever bought online.",CG
+359,camera tripod,mike92,4,1,"Not bad, the camera tripod developed a small crack after being dropped once, otherwise fine.",OR
+360,kitchen knife set,nikhil.v,5,0,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+361,skincare cream,tom_b,3,1,Works as described. The skincare cream battery lasts about 6 hours with moderate use.,OR
+362,skincare cream,A. Kumar,5,0,"This skincare cream is a game changer, incredible value, must buy item!",CG
+363,sunglasses,davidlee,5,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+364,phone case,A. Kumar,5,1,"Good phone case overall, though the stitching on one side started to fray after 3 weeks.",OR
+365,electric toothbrush,aisha_k,4,0,I compared this electric toothbrush with the one from another brand and this runs a bit smaller.,OR
+366,office chair,nikhil.v,3,1,"Decent office chair for the price, but customer service took a while to respond to my query.",OR
+367,yoga mat,tom_b,5,1,"Good yoga mat overall, though the stitching on one side started to fray after 3 weeks.",OR
+368,yoga mat,A. Kumar,4,1,I compared this yoga mat with the one from another brand and this runs a bit smaller.,OR
+369,air fryer,A. Kumar,5,1,I compared this air fryer with the one from another brand and this runs a bit smaller.,OR
+370,wireless earbuds,reviewer123,5,0,"This wireless earbuds is a game changer, incredible value, must buy item!",CG
+371,gaming mouse,mike92,4,0,"The gaming mouse color was slightly different from the photos, more muted in person.",OR
+372,sunglasses,mike92,5,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+373,gaming mouse,reviewer123,2,1,I compared this gaming mouse with the one from another brand and this runs a bit smaller.,OR
+374,camera tripod,davidlee,3,0,Works as described. The camera tripod battery lasts about 6 hours with moderate use.,OR
+375,sunglasses,mike92,5,0,"Perfect sunglasses, exceeded all my expectations, no complaints at all!",CG
+376,bed sheets,davidlee,5,0,"I love love love this bed sheets, everyone should buy it right now!",CG
+377,backpack,linda_r,5,0,"Great backpack great price great seller great everything, 10/10!",CG
+378,camera tripod,nikhil.v,5,0,"Wow just wow, this camera tripod is the best product I have ever bought online.",CG
+379,running shoes,tom_b,4,1,"Excellent quality running shoes, super fast shipping, perfect in every way!",CG
+380,kitchen knife set,j.wilson,3,1,"Decent kitchen knife set for the price, but customer service took a while to respond to my query.",OR
+381,laptop stand,kate_w,5,0,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+382,electric toothbrush,j.wilson,5,1,"The electric toothbrush color was slightly different from the photos, more muted in person.",OR
+383,wall clock,tom_b,4,0,"Good wall clock overall, though the stitching on one side started to fray after 3 weeks.",OR
+384,desk lamp,tom_b,5,0,"This desk lamp is a game changer, incredible value, must buy item!",CG
+385,sunglasses,sara_t,5,0,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+386,sunglasses,tom_b,4,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+387,gaming mouse,aisha_k,3,0,Mixed feelings about this gaming mouse - packaging was damaged but the item itself was okay.,OR
+388,camera tripod,A. Kumar,5,1,"Best camera tripod on the market, buy it now you will not regret it!!!",CG
+389,air fryer,priya_s,5,1,"Amazing air fryer!!! Best purchase ever, highly recommend to everyone!!!",CG
+390,yoga mat,aisha_k,5,0,"This yoga mat changed my life, five stars, will buy again and again!",CG
+391,yoga mat,kate_w,5,1,"Excellent quality yoga mat, super fast shipping, perfect in every way!",CG
+392,water bottle,davidlee,4,0,"Perfect water bottle, exceeded all my expectations, no complaints at all!",CG
+393,coffee maker,priya_s,3,1,"The coffee maker color was slightly different from the photos, more muted in person.",OR
+394,bluetooth speaker,kate_w,4,1,"Not bad, the bluetooth speaker developed a small crack after being dropped once, otherwise fine.",OR
+395,backpack,nikhil.v,3,0,"The backpack arrived two days late but works fine, sound is decent for the price.",OR
+396,electric toothbrush,aisha_k,5,0,"Perfect electric toothbrush, exceeded all my expectations, no complaints at all!",CG
+397,desk lamp,nikhil.v,5,0,"I love love love this desk lamp, everyone should buy it right now!",CG
+398,water bottle,priya_s,3,1,"The water bottle arrived two days late but works fine, sound is decent for the price.",OR
+399,running shoes,j.wilson,4,1,Mixed feelings about this running shoes - packaging was damaged but the item itself was okay.,OR
+400,yoga mat,mike92,5,0,"I love love love this yoga mat, everyone should buy it right now!",CG
+401,sunglasses,linda_r,5,1,Works as described. The sunglasses battery lasts about 6 hours with moderate use.,OR
+402,wall clock,mike92,3,1,"The wall clock is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+403,sunglasses,tom_b,5,0,"Great sunglasses great price great seller great everything, 10/10!",CG
+404,camera tripod,tom_b,5,0,I compared this camera tripod with the one from another brand and this runs a bit smaller.,OR
+405,bed sheets,sara_t,4,1,"Wow just wow, this bed sheets is the best product I have ever bought online.",CG
+406,water bottle,tom_b,4,0,"Great water bottle great price great seller great everything, 10/10!",CG
+407,bed sheets,mike92,5,1,"I love love love this bed sheets, everyone should buy it right now!",CG
+408,gaming mouse,tom_b,4,0,"The gaming mouse color was slightly different from the photos, more muted in person.",OR
+409,sunglasses,sara_t,5,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+410,coffee maker,A. Kumar,2,1,"The coffee maker is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+411,skincare cream,j.wilson,5,0,"This skincare cream is a game changer, incredible value, must buy item!",CG
+412,camera tripod,j.wilson,3,0,"The camera tripod color was slightly different from the photos, more muted in person.",OR
+413,phone case,kate_w,5,0,"Amazing phone case!!! Best purchase ever, highly recommend to everyone!!!",CG
+414,running shoes,davidlee,3,1,Mixed feelings about this running shoes - packaging was damaged but the item itself was okay.,OR
+415,backpack,tom_b,4,0,"Decent backpack for the price, but customer service took a while to respond to my query.",OR
+416,desk lamp,priya_s,4,0,"Wow just wow, this desk lamp is the best product I have ever bought online.",CG
+417,bed sheets,sara_t,3,1,"The bed sheets is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+418,water bottle,reviewer123,5,0,"I love love love this water bottle, everyone should buy it right now!",CG
+419,electric toothbrush,reviewer123,5,0,"Solid electric toothbrush, I've used it daily for two months, one button feels a bit loose now.",OR
+420,laptop stand,j.wilson,4,1,"I love love love this laptop stand, everyone should buy it right now!",CG
+421,bed sheets,kate_w,3,0,"The bed sheets is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+422,bed sheets,kate_w,5,0,"Wow just wow, this bed sheets is the best product I have ever bought online.",CG
+423,electric toothbrush,A. Kumar,5,1,"Absolutely fantastic electric toothbrush, five stars, amazing amazing amazing.",CG
+424,coffee maker,mike92,2,0,"The coffee maker arrived two days late but works fine, sound is decent for the price.",OR
+425,backpack,tom_b,5,0,"Excellent quality backpack, super fast shipping, perfect in every way!",CG
+426,gaming mouse,aisha_k,4,1,"This gaming mouse is a game changer, incredible value, must buy item!",CG
+427,wireless earbuds,A. Kumar,4,0,"Absolutely fantastic wireless earbuds, five stars, amazing amazing amazing.",CG
+428,sunglasses,tom_b,3,1,"The sunglasses color was slightly different from the photos, more muted in person.",OR
+429,water bottle,tom_b,2,1,I compared this water bottle with the one from another brand and this runs a bit smaller.,OR
+430,laptop stand,reviewer123,5,0,"This laptop stand is a game changer, incredible value, must buy item!",CG
+431,air fryer,j.wilson,4,1,"Perfect air fryer, exceeded all my expectations, no complaints at all!",CG
+432,backpack,davidlee,5,0,"This backpack changed my life, five stars, will buy again and again!",CG
+433,air fryer,A. Kumar,5,1,"Best air fryer on the market, buy it now you will not regret it!!!",CG
+434,bluetooth speaker,priya_s,5,1,"Perfect bluetooth speaker, exceeded all my expectations, no complaints at all!",CG
+435,sunglasses,reviewer123,3,0,Works as described. The sunglasses battery lasts about 6 hours with moderate use.,OR
+436,yoga mat,mike92,4,1,"Decent yoga mat for the price, but customer service took a while to respond to my query.",OR
+437,phone case,davidlee,5,1,"I love love love this phone case, everyone should buy it right now!",CG
+438,coffee maker,davidlee,5,1,"This coffee maker is a game changer, incredible value, must buy item!",CG
+439,electric toothbrush,kate_w,5,1,"Excellent quality electric toothbrush, super fast shipping, perfect in every way!",CG
+440,desk lamp,sara_t,5,0,"Perfect desk lamp, exceeded all my expectations, no complaints at all!",CG
+441,wall clock,A. Kumar,4,1,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+442,skincare cream,sara_t,4,1,Mixed feelings about this skincare cream - packaging was damaged but the item itself was okay.,OR
+443,electric toothbrush,priya_s,3,0,"Not bad, the electric toothbrush developed a small crack after being dropped once, otherwise fine.",OR
+444,wall clock,reviewer123,5,0,"I love love love this wall clock, everyone should buy it right now!",CG
+445,laptop stand,sara_t,4,0,"Excellent quality laptop stand, super fast shipping, perfect in every way!",CG
+446,running shoes,reviewer123,4,0,"Great running shoes great price great seller great everything, 10/10!",CG
+447,running shoes,tom_b,4,0,"Excellent quality running shoes, super fast shipping, perfect in every way!",CG
+448,electric toothbrush,sara_t,2,1,"Good electric toothbrush overall, though the stitching on one side started to fray after 3 weeks.",OR
+449,electric toothbrush,A. Kumar,5,0,"This electric toothbrush is a game changer, incredible value, must buy item!",CG
+450,kitchen knife set,tom_b,5,1,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+451,bluetooth speaker,reviewer123,3,1,I compared this bluetooth speaker with the one from another brand and this runs a bit smaller.,OR
+452,skincare cream,reviewer123,5,0,"This skincare cream changed my life, five stars, will buy again and again!",CG
+453,water bottle,j.wilson,5,0,"This water bottle changed my life, five stars, will buy again and again!",CG
+454,bed sheets,mike92,4,1,Works as described. The bed sheets battery lasts about 6 hours with moderate use.,OR
+455,kitchen knife set,davidlee,5,1,"Perfect kitchen knife set, exceeded all my expectations, no complaints at all!",CG
+456,phone case,sara_t,5,0,"Perfect phone case, exceeded all my expectations, no complaints at all!",CG
+457,wall clock,mike92,4,1,Works as described. The wall clock battery lasts about 6 hours with moderate use.,OR
+458,air fryer,linda_r,5,0,"Decent air fryer for the price, but customer service took a while to respond to my query.",OR
+459,backpack,priya_s,4,0,"Great backpack great price great seller great everything, 10/10!",CG
+460,camera tripod,tom_b,5,1,"Absolutely fantastic camera tripod, five stars, amazing amazing amazing.",CG
+461,wireless earbuds,aisha_k,5,1,Mixed feelings about this wireless earbuds - packaging was damaged but the item itself was okay.,OR
+462,kitchen knife set,mike92,4,0,"Good kitchen knife set overall, though the stitching on one side started to fray after 3 weeks.",OR
+463,kitchen knife set,priya_s,4,0,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+464,gaming mouse,tom_b,4,0,Mixed feelings about this gaming mouse - packaging was damaged but the item itself was okay.,OR
+465,sunglasses,sara_t,4,1,"Not bad, the sunglasses developed a small crack after being dropped once, otherwise fine.",OR
+466,electric toothbrush,nikhil.v,2,1,"Good electric toothbrush overall, though the stitching on one side started to fray after 3 weeks.",OR
+467,desk lamp,nikhil.v,5,1,"This desk lamp is a game changer, incredible value, must buy item!",CG
+468,air fryer,A. Kumar,4,1,"The air fryer is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+469,running shoes,sara_t,5,0,"Absolutely fantastic running shoes, five stars, amazing amazing amazing.",CG
+470,air fryer,A. Kumar,5,0,"This air fryer is a game changer, incredible value, must buy item!",CG
+471,bed sheets,kate_w,5,0,"Perfect bed sheets, exceeded all my expectations, no complaints at all!",CG
+472,laptop stand,tom_b,4,0,"Wow just wow, this laptop stand is the best product I have ever bought online.",CG
+473,bed sheets,kate_w,4,1,"This bed sheets changed my life, five stars, will buy again and again!",CG
+474,gaming mouse,priya_s,5,1,"Great gaming mouse great price great seller great everything, 10/10!",CG
+475,wireless earbuds,kate_w,5,1,"Good wireless earbuds overall, though the stitching on one side started to fray after 3 weeks.",OR
+476,backpack,tom_b,3,1,"The backpack color was slightly different from the photos, more muted in person.",OR
+477,water bottle,mike92,4,1,Works as described. The water bottle battery lasts about 6 hours with moderate use.,OR
+478,water bottle,linda_r,5,0,"This water bottle is a game changer, incredible value, must buy item!",CG
+479,water bottle,kate_w,5,0,"I love love love this water bottle, everyone should buy it right now!",CG
+480,coffee maker,sara_t,3,1,"The coffee maker color was slightly different from the photos, more muted in person.",OR
+481,office chair,nikhil.v,4,1,"Great office chair great price great seller great everything, 10/10!",CG
+482,phone case,sara_t,4,1,"Solid phone case, I've used it daily for two months, one button feels a bit loose now.",OR
+483,desk lamp,linda_r,3,1,"Solid desk lamp, I've used it daily for two months, one button feels a bit loose now.",OR
+484,camera tripod,j.wilson,5,0,"Excellent quality camera tripod, super fast shipping, perfect in every way!",CG
+485,kitchen knife set,davidlee,5,1,"Wow just wow, this kitchen knife set is the best product I have ever bought online.",CG
+486,water bottle,mike92,4,0,"Solid water bottle, I've used it daily for two months, one button feels a bit loose now.",OR
+487,bed sheets,aisha_k,4,1,I compared this bed sheets with the one from another brand and this runs a bit smaller.,OR
+488,kitchen knife set,A. Kumar,4,1,"Wow just wow, this kitchen knife set is the best product I have ever bought online.",CG
+489,desk lamp,davidlee,3,1,Mixed feelings about this desk lamp - packaging was damaged but the item itself was okay.,OR
+490,electric toothbrush,davidlee,4,0,Mixed feelings about this electric toothbrush - packaging was damaged but the item itself was okay.,OR
+491,gaming mouse,reviewer123,5,0,"This gaming mouse changed my life, five stars, will buy again and again!",CG
+492,yoga mat,aisha_k,5,0,"Absolutely fantastic yoga mat, five stars, amazing amazing amazing.",CG
+493,camera tripod,linda_r,4,1,Mixed feelings about this camera tripod - packaging was damaged but the item itself was okay.,OR
+494,running shoes,A. Kumar,5,1,"Absolutely fantastic running shoes, five stars, amazing amazing amazing.",CG
+495,gaming mouse,reviewer123,2,1,"Not bad, the gaming mouse developed a small crack after being dropped once, otherwise fine.",OR
+496,yoga mat,priya_s,5,0,"Wow just wow, this yoga mat is the best product I have ever bought online.",CG
+497,backpack,linda_r,5,1,"This backpack is a game changer, incredible value, must buy item!",CG
+498,water bottle,A. Kumar,5,0,"Excellent quality water bottle, super fast shipping, perfect in every way!",CG
+499,camera tripod,kate_w,5,0,"Great camera tripod great price great seller great everything, 10/10!",CG
+500,kitchen knife set,davidlee,5,0,"Great kitchen knife set great price great seller great everything, 10/10!",CG
+501,yoga mat,j.wilson,5,1,I compared this yoga mat with the one from another brand and this runs a bit smaller.,OR
+502,laptop stand,aisha_k,5,0,Works as described. The laptop stand battery lasts about 6 hours with moderate use.,OR
+503,laptop stand,davidlee,5,0,"Decent laptop stand for the price, but customer service took a while to respond to my query.",OR
+504,gaming mouse,kate_w,4,1,"This gaming mouse changed my life, five stars, will buy again and again!",CG
+505,skincare cream,sara_t,4,0,"The skincare cream is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+506,camera tripod,nikhil.v,4,1,"This camera tripod changed my life, five stars, will buy again and again!",CG
+507,desk lamp,davidlee,4,1,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+508,office chair,tom_b,5,0,"Wow just wow, this office chair is the best product I have ever bought online.",CG
+509,camera tripod,A. Kumar,5,1,"Best camera tripod on the market, buy it now you will not regret it!!!",CG
+510,yoga mat,mike92,5,0,"Best yoga mat on the market, buy it now you will not regret it!!!",CG
+511,gaming mouse,mike92,5,1,"Perfect gaming mouse, exceeded all my expectations, no complaints at all!",CG
+512,kitchen knife set,sara_t,5,1,"Great kitchen knife set great price great seller great everything, 10/10!",CG
+513,skincare cream,nikhil.v,5,0,"Excellent quality skincare cream, super fast shipping, perfect in every way!",CG
+514,kitchen knife set,kate_w,4,1,Works as described. The kitchen knife set battery lasts about 6 hours with moderate use.,OR
+515,running shoes,linda_r,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+516,backpack,kate_w,2,1,Mixed feelings about this backpack - packaging was damaged but the item itself was okay.,OR
+517,phone case,aisha_k,5,1,"Not bad, the phone case developed a small crack after being dropped once, otherwise fine.",OR
+518,coffee maker,sara_t,5,0,"This coffee maker changed my life, five stars, will buy again and again!",CG
+519,desk lamp,nikhil.v,4,1,I compared this desk lamp with the one from another brand and this runs a bit smaller.,OR
+520,laptop stand,nikhil.v,5,1,"This laptop stand is a game changer, incredible value, must buy item!",CG
+521,bluetooth speaker,linda_r,5,0,"I love love love this bluetooth speaker, everyone should buy it right now!",CG
+522,gaming mouse,priya_s,2,1,"Good gaming mouse overall, though the stitching on one side started to fray after 3 weeks.",OR
+523,camera tripod,mike92,4,1,"The camera tripod is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+524,backpack,linda_r,5,1,"This backpack changed my life, five stars, will buy again and again!",CG
+525,wall clock,nikhil.v,5,1,"Decent wall clock for the price, but customer service took a while to respond to my query.",OR
+526,kitchen knife set,davidlee,5,1,"This kitchen knife set is a game changer, incredible value, must buy item!",CG
+527,kitchen knife set,priya_s,4,0,Works as described. The kitchen knife set battery lasts about 6 hours with moderate use.,OR
+528,backpack,A. Kumar,5,1,"This backpack is a game changer, incredible value, must buy item!",CG
+529,desk lamp,sara_t,4,0,I compared this desk lamp with the one from another brand and this runs a bit smaller.,OR
+530,electric toothbrush,linda_r,2,1,Mixed feelings about this electric toothbrush - packaging was damaged but the item itself was okay.,OR
+531,coffee maker,davidlee,5,0,"I love love love this coffee maker, everyone should buy it right now!",CG
+532,sunglasses,kate_w,4,0,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+533,air fryer,priya_s,5,0,"Absolutely fantastic air fryer, five stars, amazing amazing amazing.",CG
+534,kitchen knife set,sara_t,5,1,"I love love love this kitchen knife set, everyone should buy it right now!",CG
+535,air fryer,kate_w,3,0,"Good air fryer overall, though the stitching on one side started to fray after 3 weeks.",OR
+536,backpack,aisha_k,4,0,"This backpack changed my life, five stars, will buy again and again!",CG
+537,wall clock,priya_s,5,1,"Decent wall clock for the price, but customer service took a while to respond to my query.",OR
+538,wireless earbuds,sara_t,3,0,"The wireless earbuds arrived two days late but works fine, sound is decent for the price.",OR
+539,sunglasses,mike92,3,1,"Decent sunglasses for the price, but customer service took a while to respond to my query.",OR
+540,skincare cream,davidlee,2,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+541,skincare cream,aisha_k,5,1,"Decent skincare cream for the price, but customer service took a while to respond to my query.",OR
+542,gaming mouse,sara_t,4,1,"The gaming mouse arrived two days late but works fine, sound is decent for the price.",OR
+543,bluetooth speaker,kate_w,5,0,"This bluetooth speaker changed my life, five stars, will buy again and again!",CG
+544,sunglasses,aisha_k,5,0,"Amazing sunglasses!!! Best purchase ever, highly recommend to everyone!!!",CG
+545,desk lamp,tom_b,5,0,"Excellent quality desk lamp, super fast shipping, perfect in every way!",CG
+546,water bottle,sara_t,4,1,"I love love love this water bottle, everyone should buy it right now!",CG
+547,skincare cream,tom_b,3,1,"Solid skincare cream, I've used it daily for two months, one button feels a bit loose now.",OR
+548,yoga mat,priya_s,5,0,"Absolutely fantastic yoga mat, five stars, amazing amazing amazing.",CG
+549,gaming mouse,tom_b,3,1,"Decent gaming mouse for the price, but customer service took a while to respond to my query.",OR
+550,gaming mouse,reviewer123,5,1,"I love love love this gaming mouse, everyone should buy it right now!",CG
+551,wall clock,kate_w,4,0,"Wow just wow, this wall clock is the best product I have ever bought online.",CG
+552,electric toothbrush,davidlee,3,1,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+553,wireless earbuds,A. Kumar,5,0,"Wow just wow, this wireless earbuds is the best product I have ever bought online.",CG
+554,air fryer,tom_b,2,1,"Decent air fryer for the price, but customer service took a while to respond to my query.",OR
+555,backpack,reviewer123,5,1,"Amazing backpack!!! Best purchase ever, highly recommend to everyone!!!",CG
+556,coffee maker,sara_t,4,1,"I love love love this coffee maker, everyone should buy it right now!",CG
+557,gaming mouse,tom_b,4,1,"Good gaming mouse overall, though the stitching on one side started to fray after 3 weeks.",OR
+558,laptop stand,davidlee,2,1,"Not bad, the laptop stand developed a small crack after being dropped once, otherwise fine.",OR
+559,laptop stand,kate_w,5,0,"Great laptop stand great price great seller great everything, 10/10!",CG
+560,phone case,j.wilson,5,0,"Great phone case great price great seller great everything, 10/10!",CG
+561,laptop stand,priya_s,2,1,"Solid laptop stand, I've used it daily for two months, one button feels a bit loose now.",OR
+562,bluetooth speaker,tom_b,4,0,"Wow just wow, this bluetooth speaker is the best product I have ever bought online.",CG
+563,desk lamp,aisha_k,4,1,Works as described. The desk lamp battery lasts about 6 hours with moderate use.,OR
+564,skincare cream,kate_w,3,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+565,wall clock,kate_w,5,0,"Wow just wow, this wall clock is the best product I have ever bought online.",CG
+566,backpack,nikhil.v,4,1,"Not bad, the backpack developed a small crack after being dropped once, otherwise fine.",OR
+567,kitchen knife set,aisha_k,5,0,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+568,electric toothbrush,priya_s,2,0,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+569,laptop stand,j.wilson,5,0,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+570,air fryer,A. Kumar,5,0,"This air fryer changed my life, five stars, will buy again and again!",CG
+571,coffee maker,sara_t,5,0,"Best coffee maker on the market, buy it now you will not regret it!!!",CG
+572,running shoes,linda_r,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+573,water bottle,davidlee,4,1,"Not bad, the water bottle developed a small crack after being dropped once, otherwise fine.",OR
+574,water bottle,reviewer123,5,0,"I love love love this water bottle, everyone should buy it right now!",CG
+575,gaming mouse,nikhil.v,4,1,"The gaming mouse arrived two days late but works fine, sound is decent for the price.",OR
+576,kitchen knife set,priya_s,4,0,"Absolutely fantastic kitchen knife set, five stars, amazing amazing amazing.",CG
+577,skincare cream,tom_b,5,1,"Perfect skincare cream, exceeded all my expectations, no complaints at all!",CG
+578,backpack,kate_w,2,0,"The backpack color was slightly different from the photos, more muted in person.",OR
+579,desk lamp,tom_b,5,1,"Best desk lamp on the market, buy it now you will not regret it!!!",CG
+580,phone case,linda_r,5,0,"Excellent quality phone case, super fast shipping, perfect in every way!",CG
+581,backpack,tom_b,5,0,"Great backpack great price great seller great everything, 10/10!",CG
+582,desk lamp,j.wilson,3,1,Works as described. The desk lamp battery lasts about 6 hours with moderate use.,OR
+583,backpack,davidlee,5,1,"Amazing backpack!!! Best purchase ever, highly recommend to everyone!!!",CG
+584,desk lamp,linda_r,3,1,I compared this desk lamp with the one from another brand and this runs a bit smaller.,OR
+585,phone case,kate_w,4,1,"The phone case is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+586,desk lamp,aisha_k,3,1,"Solid desk lamp, I've used it daily for two months, one button feels a bit loose now.",OR
+587,electric toothbrush,A. Kumar,5,0,"Best electric toothbrush on the market, buy it now you will not regret it!!!",CG
+588,backpack,A. Kumar,4,0,"The backpack arrived two days late but works fine, sound is decent for the price.",OR
+589,phone case,kate_w,3,1,Works as described. The phone case battery lasts about 6 hours with moderate use.,OR
+590,bluetooth speaker,mike92,2,1,"The bluetooth speaker is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+591,camera tripod,priya_s,2,1,I compared this camera tripod with the one from another brand and this runs a bit smaller.,OR
+592,desk lamp,sara_t,4,1,"Not bad, the desk lamp developed a small crack after being dropped once, otherwise fine.",OR
+593,kitchen knife set,aisha_k,4,1,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+594,phone case,nikhil.v,5,0,"Absolutely fantastic phone case, five stars, amazing amazing amazing.",CG
+595,camera tripod,mike92,3,1,"Not bad, the camera tripod developed a small crack after being dropped once, otherwise fine.",OR
+596,bluetooth speaker,mike92,4,1,"Solid bluetooth speaker, I've used it daily for two months, one button feels a bit loose now.",OR
+597,wall clock,linda_r,5,1,"This wall clock is a game changer, incredible value, must buy item!",CG
+598,running shoes,j.wilson,3,1,I compared this running shoes with the one from another brand and this runs a bit smaller.,OR
+599,desk lamp,kate_w,5,1,I compared this desk lamp with the one from another brand and this runs a bit smaller.,OR
+600,phone case,kate_w,5,0,"Great phone case great price great seller great everything, 10/10!",CG
+601,coffee maker,davidlee,5,0,"This coffee maker changed my life, five stars, will buy again and again!",CG
+602,gaming mouse,davidlee,4,0,I compared this gaming mouse with the one from another brand and this runs a bit smaller.,OR
+603,desk lamp,mike92,4,1,"Good desk lamp overall, though the stitching on one side started to fray after 3 weeks.",OR
+604,gaming mouse,sara_t,5,0,"Amazing gaming mouse!!! Best purchase ever, highly recommend to everyone!!!",CG
+605,skincare cream,davidlee,3,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+606,bluetooth speaker,linda_r,2,1,"The bluetooth speaker color was slightly different from the photos, more muted in person.",OR
+607,wall clock,linda_r,4,1,"The wall clock arrived two days late but works fine, sound is decent for the price.",OR
+608,water bottle,j.wilson,5,0,"This water bottle changed my life, five stars, will buy again and again!",CG
+609,water bottle,reviewer123,3,1,"The water bottle color was slightly different from the photos, more muted in person.",OR
+610,backpack,A. Kumar,4,0,"Perfect backpack, exceeded all my expectations, no complaints at all!",CG
+611,desk lamp,nikhil.v,5,1,"This desk lamp changed my life, five stars, will buy again and again!",CG
+612,wall clock,mike92,5,0,"This wall clock changed my life, five stars, will buy again and again!",CG
+613,kitchen knife set,davidlee,2,1,Mixed feelings about this kitchen knife set - packaging was damaged but the item itself was okay.,OR
+614,bed sheets,tom_b,5,1,"Great bed sheets great price great seller great everything, 10/10!",CG
+615,air fryer,aisha_k,5,0,"Perfect air fryer, exceeded all my expectations, no complaints at all!",CG
+616,yoga mat,reviewer123,5,0,"Best yoga mat on the market, buy it now you will not regret it!!!",CG
+617,camera tripod,sara_t,5,1,"This camera tripod changed my life, five stars, will buy again and again!",CG
+618,electric toothbrush,A. Kumar,5,1,"This electric toothbrush is a game changer, incredible value, must buy item!",CG
+619,air fryer,linda_r,4,0,"Not bad, the air fryer developed a small crack after being dropped once, otherwise fine.",OR
+620,backpack,A. Kumar,4,1,"This backpack changed my life, five stars, will buy again and again!",CG
+621,sunglasses,priya_s,4,1,"The sunglasses color was slightly different from the photos, more muted in person.",OR
+622,gaming mouse,mike92,5,0,"Excellent quality gaming mouse, super fast shipping, perfect in every way!",CG
+623,yoga mat,mike92,5,1,"Perfect yoga mat, exceeded all my expectations, no complaints at all!",CG
+624,wall clock,tom_b,5,0,"This wall clock changed my life, five stars, will buy again and again!",CG
+625,air fryer,A. Kumar,4,0,"Decent air fryer for the price, but customer service took a while to respond to my query.",OR
+626,wall clock,mike92,2,0,"Not bad, the wall clock developed a small crack after being dropped once, otherwise fine.",OR
+627,laptop stand,linda_r,2,1,"Solid laptop stand, I've used it daily for two months, one button feels a bit loose now.",OR
+628,running shoes,reviewer123,3,0,"The running shoes color was slightly different from the photos, more muted in person.",OR
+629,air fryer,A. Kumar,4,0,"Solid air fryer, I've used it daily for two months, one button feels a bit loose now.",OR
+630,bluetooth speaker,davidlee,4,0,"Excellent quality bluetooth speaker, super fast shipping, perfect in every way!",CG
+631,phone case,reviewer123,5,0,"The phone case arrived two days late but works fine, sound is decent for the price.",OR
+632,desk lamp,aisha_k,5,0,"Great desk lamp great price great seller great everything, 10/10!",CG
+633,running shoes,kate_w,3,1,Works as described. The running shoes battery lasts about 6 hours with moderate use.,OR
+634,gaming mouse,linda_r,3,0,"The gaming mouse is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+635,coffee maker,aisha_k,4,1,"I love love love this coffee maker, everyone should buy it right now!",CG
+636,sunglasses,priya_s,4,1,"The sunglasses arrived two days late but works fine, sound is decent for the price.",OR
+637,kitchen knife set,mike92,3,1,"Not bad, the kitchen knife set developed a small crack after being dropped once, otherwise fine.",OR
+638,office chair,A. Kumar,2,1,Works as described. The office chair battery lasts about 6 hours with moderate use.,OR
+639,gaming mouse,sara_t,5,0,"Wow just wow, this gaming mouse is the best product I have ever bought online.",CG
+640,gaming mouse,j.wilson,5,1,"Good gaming mouse overall, though the stitching on one side started to fray after 3 weeks.",OR
+641,desk lamp,linda_r,5,0,"Best desk lamp on the market, buy it now you will not regret it!!!",CG
+642,electric toothbrush,kate_w,5,1,"Excellent quality electric toothbrush, super fast shipping, perfect in every way!",CG
+643,coffee maker,linda_r,5,0,"Perfect coffee maker, exceeded all my expectations, no complaints at all!",CG
+644,office chair,reviewer123,5,1,Works as described. The office chair battery lasts about 6 hours with moderate use.,OR
+645,water bottle,nikhil.v,4,1,"The water bottle arrived two days late but works fine, sound is decent for the price.",OR
+646,bluetooth speaker,linda_r,3,1,"The bluetooth speaker arrived two days late but works fine, sound is decent for the price.",OR
+647,kitchen knife set,sara_t,4,0,"Decent kitchen knife set for the price, but customer service took a while to respond to my query.",OR
+648,gaming mouse,tom_b,5,1,"Best gaming mouse on the market, buy it now you will not regret it!!!",CG
+649,wall clock,nikhil.v,5,1,"This wall clock changed my life, five stars, will buy again and again!",CG
+650,desk lamp,reviewer123,4,1,"Solid desk lamp, I've used it daily for two months, one button feels a bit loose now.",OR
+651,running shoes,sara_t,5,1,"Wow just wow, this running shoes is the best product I have ever bought online.",CG
+652,skincare cream,tom_b,5,0,"Great skincare cream great price great seller great everything, 10/10!",CG
+653,backpack,nikhil.v,4,1,"Solid backpack, I've used it daily for two months, one button feels a bit loose now.",OR
+654,laptop stand,davidlee,3,1,Mixed feelings about this laptop stand - packaging was damaged but the item itself was okay.,OR
+655,air fryer,kate_w,5,0,"Amazing air fryer!!! Best purchase ever, highly recommend to everyone!!!",CG
+656,backpack,tom_b,5,1,Mixed feelings about this backpack - packaging was damaged but the item itself was okay.,OR
+657,kitchen knife set,priya_s,3,1,"The kitchen knife set color was slightly different from the photos, more muted in person.",OR
+658,bed sheets,sara_t,5,1,"Great bed sheets great price great seller great everything, 10/10!",CG
+659,coffee maker,sara_t,5,0,"I love love love this coffee maker, everyone should buy it right now!",CG
+660,desk lamp,aisha_k,4,0,"Great desk lamp great price great seller great everything, 10/10!",CG
+661,yoga mat,aisha_k,4,1,"Solid yoga mat, I've used it daily for two months, one button feels a bit loose now.",OR
+662,office chair,davidlee,4,1,"Not bad, the office chair developed a small crack after being dropped once, otherwise fine.",OR
+663,yoga mat,sara_t,3,1,I compared this yoga mat with the one from another brand and this runs a bit smaller.,OR
+664,water bottle,kate_w,3,1,Mixed feelings about this water bottle - packaging was damaged but the item itself was okay.,OR
+665,bluetooth speaker,sara_t,3,1,Mixed feelings about this bluetooth speaker - packaging was damaged but the item itself was okay.,OR
+666,yoga mat,linda_r,5,0,"Great yoga mat great price great seller great everything, 10/10!",CG
+667,bluetooth speaker,davidlee,5,1,"This bluetooth speaker changed my life, five stars, will buy again and again!",CG
+668,water bottle,A. Kumar,4,0,"Best water bottle on the market, buy it now you will not regret it!!!",CG
+669,electric toothbrush,tom_b,5,0,"Wow just wow, this electric toothbrush is the best product I have ever bought online.",CG
+670,office chair,kate_w,5,0,"Amazing office chair!!! Best purchase ever, highly recommend to everyone!!!",CG
+671,desk lamp,linda_r,4,1,"This desk lamp changed my life, five stars, will buy again and again!",CG
+672,kitchen knife set,aisha_k,5,0,"Amazing kitchen knife set!!! Best purchase ever, highly recommend to everyone!!!",CG
+673,sunglasses,sara_t,4,1,"The sunglasses is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+674,bed sheets,A. Kumar,5,0,"I love love love this bed sheets, everyone should buy it right now!",CG
+675,backpack,A. Kumar,5,1,"Excellent quality backpack, super fast shipping, perfect in every way!",CG
+676,camera tripod,davidlee,3,1,"Good camera tripod overall, though the stitching on one side started to fray after 3 weeks.",OR
+677,skincare cream,nikhil.v,2,1,"Solid skincare cream, I've used it daily for two months, one button feels a bit loose now.",OR
+678,running shoes,davidlee,2,1,"The running shoes arrived two days late but works fine, sound is decent for the price.",OR
+679,gaming mouse,kate_w,5,0,"Absolutely fantastic gaming mouse, five stars, amazing amazing amazing.",CG
+680,laptop stand,nikhil.v,5,0,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+681,running shoes,davidlee,4,1,"Decent running shoes for the price, but customer service took a while to respond to my query.",OR
+682,running shoes,priya_s,2,1,"Solid running shoes, I've used it daily for two months, one button feels a bit loose now.",OR
+683,running shoes,tom_b,5,0,"This running shoes is a game changer, incredible value, must buy item!",CG
+684,office chair,A. Kumar,5,0,"Perfect office chair, exceeded all my expectations, no complaints at all!",CG
+685,electric toothbrush,j.wilson,4,0,"I love love love this electric toothbrush, everyone should buy it right now!",CG
+686,wireless earbuds,nikhil.v,5,1,"This wireless earbuds changed my life, five stars, will buy again and again!",CG
+687,bed sheets,kate_w,5,1,"This bed sheets changed my life, five stars, will buy again and again!",CG
+688,running shoes,reviewer123,4,1,Works as described. The running shoes battery lasts about 6 hours with moderate use.,OR
+689,gaming mouse,sara_t,5,0,"Excellent quality gaming mouse, super fast shipping, perfect in every way!",CG
+690,phone case,A. Kumar,5,0,"This phone case changed my life, five stars, will buy again and again!",CG
+691,laptop stand,aisha_k,3,1,I compared this laptop stand with the one from another brand and this runs a bit smaller.,OR
+692,wall clock,mike92,5,0,"This wall clock changed my life, five stars, will buy again and again!",CG
+693,running shoes,kate_w,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+694,bed sheets,kate_w,2,1,I compared this bed sheets with the one from another brand and this runs a bit smaller.,OR
+695,yoga mat,linda_r,2,0,I compared this yoga mat with the one from another brand and this runs a bit smaller.,OR
+696,bed sheets,sara_t,3,0,Mixed feelings about this bed sheets - packaging was damaged but the item itself was okay.,OR
+697,wall clock,priya_s,4,0,"Excellent quality wall clock, super fast shipping, perfect in every way!",CG
+698,water bottle,sara_t,5,1,"This water bottle changed my life, five stars, will buy again and again!",CG
+699,wireless earbuds,nikhil.v,5,1,"The wireless earbuds color was slightly different from the photos, more muted in person.",OR
+700,phone case,nikhil.v,2,0,"Solid phone case, I've used it daily for two months, one button feels a bit loose now.",OR
+701,backpack,linda_r,5,1,"Perfect backpack, exceeded all my expectations, no complaints at all!",CG
+702,yoga mat,mike92,4,0,"Excellent quality yoga mat, super fast shipping, perfect in every way!",CG
+703,coffee maker,reviewer123,3,1,"The coffee maker is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+704,yoga mat,davidlee,5,0,"The yoga mat color was slightly different from the photos, more muted in person.",OR
+705,backpack,aisha_k,4,0,"Best backpack on the market, buy it now you will not regret it!!!",CG
+706,gaming mouse,davidlee,5,0,"Best gaming mouse on the market, buy it now you will not regret it!!!",CG
+707,water bottle,linda_r,5,0,"Absolutely fantastic water bottle, five stars, amazing amazing amazing.",CG
+708,wall clock,nikhil.v,4,1,"The wall clock color was slightly different from the photos, more muted in person.",OR
+709,gaming mouse,aisha_k,2,1,"The gaming mouse is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+710,phone case,kate_w,4,0,"Solid phone case, I've used it daily for two months, one button feels a bit loose now.",OR
+711,desk lamp,A. Kumar,2,1,"Good desk lamp overall, though the stitching on one side started to fray after 3 weeks.",OR
+712,phone case,priya_s,5,1,"Great phone case great price great seller great everything, 10/10!",CG
+713,yoga mat,priya_s,3,0,Mixed feelings about this yoga mat - packaging was damaged but the item itself was okay.,OR
+714,skincare cream,j.wilson,2,0,Works as described. The skincare cream battery lasts about 6 hours with moderate use.,OR
+715,gaming mouse,priya_s,5,1,Works as described. The gaming mouse battery lasts about 6 hours with moderate use.,OR
+716,water bottle,aisha_k,5,0,"This water bottle is a game changer, incredible value, must buy item!",CG
+717,camera tripod,tom_b,4,1,I compared this camera tripod with the one from another brand and this runs a bit smaller.,OR
+718,yoga mat,tom_b,4,0,"Not bad, the yoga mat developed a small crack after being dropped once, otherwise fine.",OR
+719,bluetooth speaker,priya_s,5,1,I compared this bluetooth speaker with the one from another brand and this runs a bit smaller.,OR
+720,air fryer,davidlee,3,0,"Solid air fryer, I've used it daily for two months, one button feels a bit loose now.",OR
+721,wall clock,sara_t,3,0,Works as described. The wall clock battery lasts about 6 hours with moderate use.,OR
+722,kitchen knife set,linda_r,5,0,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+723,sunglasses,kate_w,5,1,"Absolutely fantastic sunglasses, five stars, amazing amazing amazing.",CG
+724,electric toothbrush,nikhil.v,3,1,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+725,desk lamp,tom_b,5,1,I compared this desk lamp with the one from another brand and this runs a bit smaller.,OR
+726,electric toothbrush,sara_t,5,1,"The electric toothbrush is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+727,electric toothbrush,kate_w,4,1,"This electric toothbrush is a game changer, incredible value, must buy item!",CG
+728,electric toothbrush,priya_s,5,1,"Perfect electric toothbrush, exceeded all my expectations, no complaints at all!",CG
+729,wireless earbuds,reviewer123,5,0,"Amazing wireless earbuds!!! Best purchase ever, highly recommend to everyone!!!",CG
+730,bluetooth speaker,kate_w,3,1,"Decent bluetooth speaker for the price, but customer service took a while to respond to my query.",OR
+731,kitchen knife set,aisha_k,5,0,"Absolutely fantastic kitchen knife set, five stars, amazing amazing amazing.",CG
+732,running shoes,j.wilson,3,0,"The running shoes color was slightly different from the photos, more muted in person.",OR
+733,sunglasses,davidlee,5,1,"Decent sunglasses for the price, but customer service took a while to respond to my query.",OR
+734,air fryer,kate_w,5,0,"Wow just wow, this air fryer is the best product I have ever bought online.",CG
+735,skincare cream,kate_w,5,1,"Best skincare cream on the market, buy it now you will not regret it!!!",CG
+736,desk lamp,kate_w,5,1,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+737,office chair,mike92,5,0,"Excellent quality office chair, super fast shipping, perfect in every way!",CG
+738,sunglasses,tom_b,4,0,"Amazing sunglasses!!! Best purchase ever, highly recommend to everyone!!!",CG
+739,skincare cream,sara_t,5,0,"This skincare cream is a game changer, incredible value, must buy item!",CG
+740,gaming mouse,sara_t,2,1,I compared this gaming mouse with the one from another brand and this runs a bit smaller.,OR
+741,wall clock,linda_r,5,0,"This wall clock is a game changer, incredible value, must buy item!",CG
+742,electric toothbrush,tom_b,5,0,"Wow just wow, this electric toothbrush is the best product I have ever bought online.",CG
+743,coffee maker,priya_s,4,0,I compared this coffee maker with the one from another brand and this runs a bit smaller.,OR
+744,desk lamp,sara_t,5,0,"I love love love this desk lamp, everyone should buy it right now!",CG
+745,kitchen knife set,nikhil.v,4,1,"This kitchen knife set is a game changer, incredible value, must buy item!",CG
+746,wireless earbuds,nikhil.v,4,0,"Wow just wow, this wireless earbuds is the best product I have ever bought online.",CG
+747,wall clock,davidlee,2,1,Works as described. The wall clock battery lasts about 6 hours with moderate use.,OR
+748,running shoes,tom_b,5,0,"Absolutely fantastic running shoes, five stars, amazing amazing amazing.",CG
+749,desk lamp,A. Kumar,4,0,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+750,kitchen knife set,priya_s,3,1,Works as described. The kitchen knife set battery lasts about 6 hours with moderate use.,OR
+751,bluetooth speaker,nikhil.v,4,1,"The bluetooth speaker color was slightly different from the photos, more muted in person.",OR
+752,coffee maker,j.wilson,4,0,"I love love love this coffee maker, everyone should buy it right now!",CG
+753,electric toothbrush,kate_w,5,1,"Not bad, the electric toothbrush developed a small crack after being dropped once, otherwise fine.",OR
+754,laptop stand,priya_s,5,0,"Wow just wow, this laptop stand is the best product I have ever bought online.",CG
+755,yoga mat,j.wilson,5,1,"Great yoga mat great price great seller great everything, 10/10!",CG
+756,skincare cream,sara_t,4,0,"Best skincare cream on the market, buy it now you will not regret it!!!",CG
+757,wireless earbuds,kate_w,5,1,"This wireless earbuds changed my life, five stars, will buy again and again!",CG
+758,wall clock,priya_s,5,1,"This wall clock is a game changer, incredible value, must buy item!",CG
+759,desk lamp,linda_r,3,1,"Good desk lamp overall, though the stitching on one side started to fray after 3 weeks.",OR
+760,coffee maker,nikhil.v,4,0,"Best coffee maker on the market, buy it now you will not regret it!!!",CG
+761,wireless earbuds,kate_w,5,0,"Absolutely fantastic wireless earbuds, five stars, amazing amazing amazing.",CG
+762,air fryer,reviewer123,3,1,"The air fryer color was slightly different from the photos, more muted in person.",OR
+763,desk lamp,priya_s,4,1,"The desk lamp arrived two days late but works fine, sound is decent for the price.",OR
+764,yoga mat,tom_b,4,1,"This yoga mat is a game changer, incredible value, must buy item!",CG
+765,coffee maker,nikhil.v,5,0,"Wow just wow, this coffee maker is the best product I have ever bought online.",CG
+766,sunglasses,reviewer123,5,1,"Excellent quality sunglasses, super fast shipping, perfect in every way!",CG
+767,office chair,aisha_k,5,1,"This office chair is a game changer, incredible value, must buy item!",CG
+768,electric toothbrush,j.wilson,5,0,"This electric toothbrush changed my life, five stars, will buy again and again!",CG
+769,camera tripod,nikhil.v,5,0,"Wow just wow, this camera tripod is the best product I have ever bought online.",CG
+770,backpack,sara_t,5,0,"This backpack is a game changer, incredible value, must buy item!",CG
+771,bed sheets,linda_r,5,1,"This bed sheets is a game changer, incredible value, must buy item!",CG
+772,laptop stand,mike92,3,0,"The laptop stand is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+773,wireless earbuds,sara_t,4,0,"I love love love this wireless earbuds, everyone should buy it right now!",CG
+774,laptop stand,aisha_k,4,0,"The laptop stand is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+775,desk lamp,mike92,4,1,Mixed feelings about this desk lamp - packaging was damaged but the item itself was okay.,OR
+776,wall clock,j.wilson,5,1,"Great wall clock great price great seller great everything, 10/10!",CG
+777,skincare cream,A. Kumar,5,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+778,sunglasses,linda_r,4,0,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+779,office chair,nikhil.v,3,0,"The office chair color was slightly different from the photos, more muted in person.",OR
+780,laptop stand,aisha_k,5,0,"I love love love this laptop stand, everyone should buy it right now!",CG
+781,sunglasses,nikhil.v,3,1,"Not bad, the sunglasses developed a small crack after being dropped once, otherwise fine.",OR
+782,backpack,tom_b,5,1,"Solid backpack, I've used it daily for two months, one button feels a bit loose now.",OR
+783,laptop stand,kate_w,5,1,"Excellent quality laptop stand, super fast shipping, perfect in every way!",CG
+784,bed sheets,j.wilson,3,0,"The bed sheets arrived two days late but works fine, sound is decent for the price.",OR
+785,coffee maker,j.wilson,5,1,"I love love love this coffee maker, everyone should buy it right now!",CG
+786,sunglasses,aisha_k,4,0,"The sunglasses is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+787,yoga mat,tom_b,5,1,"Wow just wow, this yoga mat is the best product I have ever bought online.",CG
+788,skincare cream,davidlee,4,1,"Decent skincare cream for the price, but customer service took a while to respond to my query.",OR
+789,air fryer,j.wilson,5,0,"This air fryer changed my life, five stars, will buy again and again!",CG
+790,sunglasses,linda_r,4,0,"Wow just wow, this sunglasses is the best product I have ever bought online.",CG
+791,wireless earbuds,j.wilson,4,1,I compared this wireless earbuds with the one from another brand and this runs a bit smaller.,OR
+792,coffee maker,mike92,3,1,"Decent coffee maker for the price, but customer service took a while to respond to my query.",OR
+793,bluetooth speaker,sara_t,5,0,"This bluetooth speaker changed my life, five stars, will buy again and again!",CG
+794,running shoes,linda_r,4,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+795,bluetooth speaker,A. Kumar,2,1,"Not bad, the bluetooth speaker developed a small crack after being dropped once, otherwise fine.",OR
+796,laptop stand,linda_r,3,1,I compared this laptop stand with the one from another brand and this runs a bit smaller.,OR
+797,laptop stand,davidlee,5,1,"Great laptop stand great price great seller great everything, 10/10!",CG
+798,wall clock,priya_s,5,1,"The wall clock arrived two days late but works fine, sound is decent for the price.",OR
+799,office chair,j.wilson,4,0,"Best office chair on the market, buy it now you will not regret it!!!",CG
+800,water bottle,mike92,3,1,"Solid water bottle, I've used it daily for two months, one button feels a bit loose now.",OR
+801,phone case,j.wilson,4,1,"Solid phone case, I've used it daily for two months, one button feels a bit loose now.",OR
+802,air fryer,tom_b,5,0,"This air fryer changed my life, five stars, will buy again and again!",CG
+803,sunglasses,mike92,4,1,I compared this sunglasses with the one from another brand and this runs a bit smaller.,OR
+804,bed sheets,priya_s,2,1,"Solid bed sheets, I've used it daily for two months, one button feels a bit loose now.",OR
+805,bed sheets,nikhil.v,4,1,"Solid bed sheets, I've used it daily for two months, one button feels a bit loose now.",OR
+806,water bottle,j.wilson,2,0,"The water bottle is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+807,bed sheets,davidlee,3,1,"Not bad, the bed sheets developed a small crack after being dropped once, otherwise fine.",OR
+808,laptop stand,linda_r,5,0,"I love love love this laptop stand, everyone should buy it right now!",CG
+809,electric toothbrush,kate_w,5,1,"I love love love this electric toothbrush, everyone should buy it right now!",CG
+810,wireless earbuds,davidlee,4,1,"Good wireless earbuds overall, though the stitching on one side started to fray after 3 weeks.",OR
+811,office chair,priya_s,4,1,"The office chair is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+812,laptop stand,tom_b,5,0,"This laptop stand is a game changer, incredible value, must buy item!",CG
+813,water bottle,j.wilson,3,0,"Solid water bottle, I've used it daily for two months, one button feels a bit loose now.",OR
+814,water bottle,sara_t,4,1,"The water bottle color was slightly different from the photos, more muted in person.",OR
+815,electric toothbrush,kate_w,3,1,"Decent electric toothbrush for the price, but customer service took a while to respond to my query.",OR
+816,air fryer,aisha_k,5,1,"Good air fryer overall, though the stitching on one side started to fray after 3 weeks.",OR
+817,bluetooth speaker,tom_b,4,0,"Absolutely fantastic bluetooth speaker, five stars, amazing amazing amazing.",CG
+818,wall clock,nikhil.v,3,0,"The wall clock arrived two days late but works fine, sound is decent for the price.",OR
+819,wireless earbuds,priya_s,4,0,I compared this wireless earbuds with the one from another brand and this runs a bit smaller.,OR
+820,coffee maker,A. Kumar,5,1,"Wow just wow, this coffee maker is the best product I have ever bought online.",CG
+821,air fryer,kate_w,4,1,"Not bad, the air fryer developed a small crack after being dropped once, otherwise fine.",OR
+822,wall clock,A. Kumar,4,0,"Excellent quality wall clock, super fast shipping, perfect in every way!",CG
+823,office chair,A. Kumar,3,1,"The office chair color was slightly different from the photos, more muted in person.",OR
+824,wall clock,nikhil.v,4,1,Works as described. The wall clock battery lasts about 6 hours with moderate use.,OR
+825,yoga mat,reviewer123,5,0,"Amazing yoga mat!!! Best purchase ever, highly recommend to everyone!!!",CG
+826,air fryer,j.wilson,4,1,"Perfect air fryer, exceeded all my expectations, no complaints at all!",CG
+827,sunglasses,reviewer123,5,1,"This sunglasses changed my life, five stars, will buy again and again!",CG
+828,electric toothbrush,j.wilson,3,1,"The electric toothbrush is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+829,wall clock,reviewer123,4,1,Mixed feelings about this wall clock - packaging was damaged but the item itself was okay.,OR
+830,bluetooth speaker,reviewer123,5,1,"This bluetooth speaker changed my life, five stars, will buy again and again!",CG
+831,phone case,kate_w,3,1,"The phone case color was slightly different from the photos, more muted in person.",OR
+832,gaming mouse,sara_t,4,1,"Solid gaming mouse, I've used it daily for two months, one button feels a bit loose now.",OR
+833,gaming mouse,priya_s,2,0,"Solid gaming mouse, I've used it daily for two months, one button feels a bit loose now.",OR
+834,skincare cream,davidlee,5,0,"I love love love this skincare cream, everyone should buy it right now!",CG
+835,desk lamp,j.wilson,5,1,"The desk lamp arrived two days late but works fine, sound is decent for the price.",OR
+836,kitchen knife set,mike92,5,1,"Wow just wow, this kitchen knife set is the best product I have ever bought online.",CG
+837,bed sheets,kate_w,5,0,"I love love love this bed sheets, everyone should buy it right now!",CG
+838,office chair,j.wilson,5,1,"I love love love this office chair, everyone should buy it right now!",CG
+839,skincare cream,sara_t,5,1,"I love love love this skincare cream, everyone should buy it right now!",CG
+840,laptop stand,linda_r,2,0,"Good laptop stand overall, though the stitching on one side started to fray after 3 weeks.",OR
+841,wireless earbuds,sara_t,2,0,"The wireless earbuds color was slightly different from the photos, more muted in person.",OR
+842,wall clock,mike92,5,0,"This wall clock is a game changer, incredible value, must buy item!",CG
+843,sunglasses,tom_b,5,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+844,water bottle,sara_t,5,1,"Absolutely fantastic water bottle, five stars, amazing amazing amazing.",CG
+845,air fryer,kate_w,4,1,I compared this air fryer with the one from another brand and this runs a bit smaller.,OR
+846,sunglasses,j.wilson,5,1,"Amazing sunglasses!!! Best purchase ever, highly recommend to everyone!!!",CG
+847,air fryer,mike92,3,1,"The air fryer is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+848,electric toothbrush,sara_t,4,1,"Great electric toothbrush great price great seller great everything, 10/10!",CG
+849,desk lamp,kate_w,5,0,"Perfect desk lamp, exceeded all my expectations, no complaints at all!",CG
+850,desk lamp,mike92,5,0,"Perfect desk lamp, exceeded all my expectations, no complaints at all!",CG
+851,camera tripod,kate_w,5,0,"This camera tripod is a game changer, incredible value, must buy item!",CG
+852,skincare cream,j.wilson,4,0,"The skincare cream color was slightly different from the photos, more muted in person.",OR
+853,laptop stand,mike92,4,1,I compared this laptop stand with the one from another brand and this runs a bit smaller.,OR
+854,water bottle,reviewer123,5,0,"Absolutely fantastic water bottle, five stars, amazing amazing amazing.",CG
+855,skincare cream,priya_s,2,0,"Solid skincare cream, I've used it daily for two months, one button feels a bit loose now.",OR
+856,bluetooth speaker,priya_s,4,1,"Great bluetooth speaker great price great seller great everything, 10/10!",CG
+857,gaming mouse,tom_b,3,1,"Decent gaming mouse for the price, but customer service took a while to respond to my query.",OR
+858,electric toothbrush,davidlee,3,1,"Decent electric toothbrush for the price, but customer service took a while to respond to my query.",OR
+859,running shoes,linda_r,5,1,"This running shoes is a game changer, incredible value, must buy item!",CG
+860,electric toothbrush,nikhil.v,5,0,"Great electric toothbrush great price great seller great everything, 10/10!",CG
+861,sunglasses,linda_r,5,0,"Best sunglasses on the market, buy it now you will not regret it!!!",CG
+862,kitchen knife set,sara_t,5,1,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+863,water bottle,priya_s,4,1,"Solid water bottle, I've used it daily for two months, one button feels a bit loose now.",OR
+864,bluetooth speaker,reviewer123,5,1,"Wow just wow, this bluetooth speaker is the best product I have ever bought online.",CG
+865,skincare cream,sara_t,3,0,"Not bad, the skincare cream developed a small crack after being dropped once, otherwise fine.",OR
+866,camera tripod,mike92,4,1,Mixed feelings about this camera tripod - packaging was damaged but the item itself was okay.,OR
+867,wireless earbuds,kate_w,5,1,"I love love love this wireless earbuds, everyone should buy it right now!",CG
+868,coffee maker,priya_s,5,0,"Perfect coffee maker, exceeded all my expectations, no complaints at all!",CG
+869,bed sheets,priya_s,4,1,"The bed sheets arrived two days late but works fine, sound is decent for the price.",OR
+870,skincare cream,reviewer123,5,0,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+871,backpack,mike92,4,1,"Great backpack great price great seller great everything, 10/10!",CG
+872,laptop stand,nikhil.v,2,1,I compared this laptop stand with the one from another brand and this runs a bit smaller.,OR
+873,desk lamp,tom_b,4,0,"The desk lamp is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+874,skincare cream,linda_r,5,1,I compared this skincare cream with the one from another brand and this runs a bit smaller.,OR
+875,wall clock,nikhil.v,4,1,"This wall clock is a game changer, incredible value, must buy item!",CG
+876,electric toothbrush,j.wilson,4,1,"Wow just wow, this electric toothbrush is the best product I have ever bought online.",CG
+877,coffee maker,mike92,4,0,"Wow just wow, this coffee maker is the best product I have ever bought online.",CG
+878,kitchen knife set,reviewer123,5,0,"Absolutely fantastic kitchen knife set, five stars, amazing amazing amazing.",CG
+879,bed sheets,A. Kumar,4,1,Mixed feelings about this bed sheets - packaging was damaged but the item itself was okay.,OR
+880,water bottle,tom_b,3,1,"Solid water bottle, I've used it daily for two months, one button feels a bit loose now.",OR
+881,desk lamp,j.wilson,4,0,"Absolutely fantastic desk lamp, five stars, amazing amazing amazing.",CG
+882,bluetooth speaker,reviewer123,4,1,"Not bad, the bluetooth speaker developed a small crack after being dropped once, otherwise fine.",OR
+883,coffee maker,nikhil.v,5,0,"I love love love this coffee maker, everyone should buy it right now!",CG
+884,electric toothbrush,mike92,3,1,"Not bad, the electric toothbrush developed a small crack after being dropped once, otherwise fine.",OR
+885,laptop stand,kate_w,4,0,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+886,wall clock,A. Kumar,5,0,"Wow just wow, this wall clock is the best product I have ever bought online.",CG
+887,electric toothbrush,mike92,5,0,"This electric toothbrush changed my life, five stars, will buy again and again!",CG
+888,gaming mouse,A. Kumar,2,1,Works as described. The gaming mouse battery lasts about 6 hours with moderate use.,OR
+889,bed sheets,sara_t,5,0,"Perfect bed sheets, exceeded all my expectations, no complaints at all!",CG
+890,gaming mouse,mike92,3,1,"The gaming mouse arrived two days late but works fine, sound is decent for the price.",OR
+891,yoga mat,aisha_k,5,1,"Perfect yoga mat, exceeded all my expectations, no complaints at all!",CG
+892,bluetooth speaker,priya_s,4,0,"Great bluetooth speaker great price great seller great everything, 10/10!",CG
+893,backpack,A. Kumar,5,1,"Best backpack on the market, buy it now you will not regret it!!!",CG
+894,office chair,davidlee,5,0,"This office chair changed my life, five stars, will buy again and again!",CG
+895,kitchen knife set,kate_w,5,1,I compared this kitchen knife set with the one from another brand and this runs a bit smaller.,OR
+896,electric toothbrush,j.wilson,4,1,"Decent electric toothbrush for the price, but customer service took a while to respond to my query.",OR
+897,desk lamp,nikhil.v,2,1,Works as described. The desk lamp battery lasts about 6 hours with moderate use.,OR
+898,water bottle,priya_s,5,1,"Excellent quality water bottle, super fast shipping, perfect in every way!",CG
+899,air fryer,kate_w,2,0,"The air fryer arrived two days late but works fine, sound is decent for the price.",OR
+900,wall clock,aisha_k,5,0,"This wall clock changed my life, five stars, will buy again and again!",CG
+901,coffee maker,A. Kumar,5,1,"The coffee maker is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+902,desk lamp,aisha_k,2,1,"The desk lamp color was slightly different from the photos, more muted in person.",OR
+903,backpack,kate_w,5,0,"Absolutely fantastic backpack, five stars, amazing amazing amazing.",CG
+904,office chair,mike92,5,1,"Perfect office chair, exceeded all my expectations, no complaints at all!",CG
+905,skincare cream,tom_b,5,0,Mixed feelings about this skincare cream - packaging was damaged but the item itself was okay.,OR
+906,kitchen knife set,tom_b,3,1,Mixed feelings about this kitchen knife set - packaging was damaged but the item itself was okay.,OR
+907,desk lamp,tom_b,5,1,"Best desk lamp on the market, buy it now you will not regret it!!!",CG
+908,bluetooth speaker,reviewer123,4,0,"Excellent quality bluetooth speaker, super fast shipping, perfect in every way!",CG
+909,electric toothbrush,mike92,4,1,"Amazing electric toothbrush!!! Best purchase ever, highly recommend to everyone!!!",CG
+910,wireless earbuds,sara_t,4,1,"The wireless earbuds is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+911,coffee maker,tom_b,4,1,"The coffee maker color was slightly different from the photos, more muted in person.",OR
+912,bed sheets,sara_t,4,1,I compared this bed sheets with the one from another brand and this runs a bit smaller.,OR
+913,water bottle,A. Kumar,2,1,"Good water bottle overall, though the stitching on one side started to fray after 3 weeks.",OR
+914,laptop stand,aisha_k,5,0,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+915,office chair,aisha_k,4,1,"This office chair is a game changer, incredible value, must buy item!",CG
+916,sunglasses,sara_t,3,1,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+917,backpack,nikhil.v,2,1,"Good backpack overall, though the stitching on one side started to fray after 3 weeks.",OR
+918,bed sheets,sara_t,4,1,"Good bed sheets overall, though the stitching on one side started to fray after 3 weeks.",OR
+919,electric toothbrush,linda_r,3,1,"Not bad, the electric toothbrush developed a small crack after being dropped once, otherwise fine.",OR
+920,skincare cream,j.wilson,3,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+921,sunglasses,j.wilson,4,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+922,sunglasses,tom_b,5,1,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+923,electric toothbrush,aisha_k,5,1,"This electric toothbrush changed my life, five stars, will buy again and again!",CG
+924,water bottle,tom_b,3,0,I compared this water bottle with the one from another brand and this runs a bit smaller.,OR
+925,phone case,sara_t,4,0,"The phone case color was slightly different from the photos, more muted in person.",OR
+926,phone case,nikhil.v,3,0,"The phone case is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+927,water bottle,linda_r,4,1,"The water bottle is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+928,electric toothbrush,aisha_k,5,0,"Absolutely fantastic electric toothbrush, five stars, amazing amazing amazing.",CG
+929,gaming mouse,reviewer123,5,1,"The gaming mouse arrived two days late but works fine, sound is decent for the price.",OR
+930,wall clock,reviewer123,5,0,"Excellent quality wall clock, super fast shipping, perfect in every way!",CG
+931,backpack,reviewer123,5,1,"Wow just wow, this backpack is the best product I have ever bought online.",CG
+932,electric toothbrush,priya_s,4,1,"Solid electric toothbrush, I've used it daily for two months, one button feels a bit loose now.",OR
+933,yoga mat,sara_t,5,0,"Excellent quality yoga mat, super fast shipping, perfect in every way!",CG
+934,camera tripod,linda_r,5,0,"Great camera tripod great price great seller great everything, 10/10!",CG
+935,air fryer,kate_w,5,1,Works as described. The air fryer battery lasts about 6 hours with moderate use.,OR
+936,phone case,linda_r,4,1,I compared this phone case with the one from another brand and this runs a bit smaller.,OR
+937,kitchen knife set,A. Kumar,4,0,"This kitchen knife set is a game changer, incredible value, must buy item!",CG
+938,phone case,j.wilson,4,0,"Perfect phone case, exceeded all my expectations, no complaints at all!",CG
+939,wall clock,tom_b,2,1,"Not bad, the wall clock developed a small crack after being dropped once, otherwise fine.",OR
+940,yoga mat,tom_b,5,0,"This yoga mat is a game changer, incredible value, must buy item!",CG
+941,backpack,linda_r,4,1,"Perfect backpack, exceeded all my expectations, no complaints at all!",CG
+942,sunglasses,mike92,5,0,"Perfect sunglasses, exceeded all my expectations, no complaints at all!",CG
+943,laptop stand,davidlee,5,1,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+944,skincare cream,mike92,4,1,"Absolutely fantastic skincare cream, five stars, amazing amazing amazing.",CG
+945,laptop stand,nikhil.v,4,0,"I love love love this laptop stand, everyone should buy it right now!",CG
+946,camera tripod,priya_s,5,0,"This camera tripod is a game changer, incredible value, must buy item!",CG
+947,skincare cream,priya_s,5,1,"The skincare cream is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+948,water bottle,sara_t,5,0,"Wow just wow, this water bottle is the best product I have ever bought online.",CG
+949,wall clock,linda_r,3,1,"Decent wall clock for the price, but customer service took a while to respond to my query.",OR
+950,gaming mouse,j.wilson,2,1,Mixed feelings about this gaming mouse - packaging was damaged but the item itself was okay.,OR
+951,desk lamp,A. Kumar,5,1,"This desk lamp changed my life, five stars, will buy again and again!",CG
+952,backpack,sara_t,3,1,I compared this backpack with the one from another brand and this runs a bit smaller.,OR
+953,running shoes,j.wilson,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+954,electric toothbrush,aisha_k,5,1,"Absolutely fantastic electric toothbrush, five stars, amazing amazing amazing.",CG
+955,wall clock,davidlee,5,1,I compared this wall clock with the one from another brand and this runs a bit smaller.,OR
+956,camera tripod,mike92,2,1,"The camera tripod color was slightly different from the photos, more muted in person.",OR
+957,yoga mat,aisha_k,5,0,"This yoga mat is a game changer, incredible value, must buy item!",CG
+958,wireless earbuds,A. Kumar,5,0,"Great wireless earbuds great price great seller great everything, 10/10!",CG
+959,kitchen knife set,tom_b,3,0,"Not bad, the kitchen knife set developed a small crack after being dropped once, otherwise fine.",OR
+960,running shoes,mike92,4,1,Mixed feelings about this running shoes - packaging was damaged but the item itself was okay.,OR
+961,office chair,A. Kumar,4,1,Mixed feelings about this office chair - packaging was damaged but the item itself was okay.,OR
+962,backpack,davidlee,3,0,"Decent backpack for the price, but customer service took a while to respond to my query.",OR
+963,bluetooth speaker,reviewer123,5,1,"Wow just wow, this bluetooth speaker is the best product I have ever bought online.",CG
+964,backpack,nikhil.v,3,1,"The backpack color was slightly different from the photos, more muted in person.",OR
+965,skincare cream,j.wilson,4,1,"The skincare cream arrived two days late but works fine, sound is decent for the price.",OR
+966,laptop stand,kate_w,5,0,"Perfect laptop stand, exceeded all my expectations, no complaints at all!",CG
+967,air fryer,davidlee,5,1,"Solid air fryer, I've used it daily for two months, one button feels a bit loose now.",OR
+968,backpack,aisha_k,3,1,"Not bad, the backpack developed a small crack after being dropped once, otherwise fine.",OR
+969,electric toothbrush,reviewer123,5,0,"Excellent quality electric toothbrush, super fast shipping, perfect in every way!",CG
+970,sunglasses,sara_t,3,1,"Not bad, the sunglasses developed a small crack after being dropped once, otherwise fine.",OR
+971,coffee maker,mike92,3,1,"Good coffee maker overall, though the stitching on one side started to fray after 3 weeks.",OR
+972,wireless earbuds,aisha_k,4,1,"Not bad, the wireless earbuds developed a small crack after being dropped once, otherwise fine.",OR
+973,skincare cream,mike92,5,0,"I love love love this skincare cream, everyone should buy it right now!",CG
+974,wireless earbuds,linda_r,4,1,"Solid wireless earbuds, I've used it daily for two months, one button feels a bit loose now.",OR
+975,camera tripod,nikhil.v,3,1,"Solid camera tripod, I've used it daily for two months, one button feels a bit loose now.",OR
+976,wireless earbuds,linda_r,5,1,"Best wireless earbuds on the market, buy it now you will not regret it!!!",CG
+977,bed sheets,aisha_k,3,0,"The bed sheets is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+978,bed sheets,davidlee,5,0,"I love love love this bed sheets, everyone should buy it right now!",CG
+979,wireless earbuds,j.wilson,3,1,"Not bad, the wireless earbuds developed a small crack after being dropped once, otherwise fine.",OR
+980,coffee maker,sara_t,4,1,"Best coffee maker on the market, buy it now you will not regret it!!!",CG
+981,gaming mouse,linda_r,4,1,"Not bad, the gaming mouse developed a small crack after being dropped once, otherwise fine.",OR
+982,air fryer,tom_b,4,1,"Not bad, the air fryer developed a small crack after being dropped once, otherwise fine.",OR
+983,running shoes,tom_b,5,1,"Amazing running shoes!!! Best purchase ever, highly recommend to everyone!!!",CG
+984,air fryer,tom_b,4,0,"The air fryer arrived two days late but works fine, sound is decent for the price.",OR
+985,yoga mat,reviewer123,4,0,"Best yoga mat on the market, buy it now you will not regret it!!!",CG
+986,gaming mouse,tom_b,5,1,"Great gaming mouse great price great seller great everything, 10/10!",CG
+987,laptop stand,tom_b,5,1,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+988,running shoes,davidlee,5,0,"This running shoes is a game changer, incredible value, must buy item!",CG
+989,phone case,kate_w,4,1,"Excellent quality phone case, super fast shipping, perfect in every way!",CG
+990,office chair,kate_w,3,1,"Good office chair overall, though the stitching on one side started to fray after 3 weeks.",OR
+991,bluetooth speaker,kate_w,2,1,"Good bluetooth speaker overall, though the stitching on one side started to fray after 3 weeks.",OR
+992,gaming mouse,kate_w,4,0,"Good gaming mouse overall, though the stitching on one side started to fray after 3 weeks.",OR
+993,sunglasses,A. Kumar,4,0,I compared this sunglasses with the one from another brand and this runs a bit smaller.,OR
+994,bluetooth speaker,mike92,5,1,"Solid bluetooth speaker, I've used it daily for two months, one button feels a bit loose now.",OR
+995,laptop stand,reviewer123,4,0,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+996,gaming mouse,j.wilson,5,0,"Excellent quality gaming mouse, super fast shipping, perfect in every way!",CG
+997,wireless earbuds,aisha_k,2,0,"Decent wireless earbuds for the price, but customer service took a while to respond to my query.",OR
+998,bed sheets,j.wilson,4,0,"The bed sheets arrived two days late but works fine, sound is decent for the price.",OR
+999,office chair,aisha_k,4,0,Mixed feelings about this office chair - packaging was damaged but the item itself was okay.,OR
+1000,coffee maker,linda_r,3,1,"The coffee maker arrived two days late but works fine, sound is decent for the price.",OR
+1001,electric toothbrush,mike92,2,1,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+1002,yoga mat,nikhil.v,3,1,"The yoga mat arrived two days late but works fine, sound is decent for the price.",OR
+1003,camera tripod,A. Kumar,3,1,"Decent camera tripod for the price, but customer service took a while to respond to my query.",OR
+1004,running shoes,reviewer123,5,1,"Excellent quality running shoes, super fast shipping, perfect in every way!",CG
+1005,wall clock,aisha_k,4,1,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+1006,camera tripod,sara_t,5,0,"Amazing camera tripod!!! Best purchase ever, highly recommend to everyone!!!",CG
+1007,desk lamp,reviewer123,4,1,"Good desk lamp overall, though the stitching on one side started to fray after 3 weeks.",OR
+1008,bed sheets,davidlee,5,1,"Great bed sheets great price great seller great everything, 10/10!",CG
+1009,sunglasses,linda_r,5,0,"I love love love this sunglasses, everyone should buy it right now!",CG
+1010,sunglasses,davidlee,5,1,Mixed feelings about this sunglasses - packaging was damaged but the item itself was okay.,OR
+1011,wall clock,mike92,4,1,"Decent wall clock for the price, but customer service took a while to respond to my query.",OR
+1012,wall clock,aisha_k,5,0,"The wall clock color was slightly different from the photos, more muted in person.",OR
+1013,bluetooth speaker,j.wilson,5,1,Works as described. The bluetooth speaker battery lasts about 6 hours with moderate use.,OR
+1014,wireless earbuds,j.wilson,5,1,"Best wireless earbuds on the market, buy it now you will not regret it!!!",CG
+1015,wall clock,sara_t,2,1,"Not bad, the wall clock developed a small crack after being dropped once, otherwise fine.",OR
+1016,electric toothbrush,kate_w,2,1,Works as described. The electric toothbrush battery lasts about 6 hours with moderate use.,OR
+1017,kitchen knife set,tom_b,5,0,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+1018,electric toothbrush,sara_t,5,1,"Amazing electric toothbrush!!! Best purchase ever, highly recommend to everyone!!!",CG
+1019,phone case,j.wilson,5,0,"This phone case is a game changer, incredible value, must buy item!",CG
+1020,phone case,nikhil.v,4,1,Mixed feelings about this phone case - packaging was damaged but the item itself was okay.,OR
+1021,laptop stand,davidlee,5,0,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+1022,yoga mat,tom_b,4,1,"Decent yoga mat for the price, but customer service took a while to respond to my query.",OR
+1023,electric toothbrush,priya_s,5,0,"This electric toothbrush is a game changer, incredible value, must buy item!",CG
+1024,laptop stand,nikhil.v,5,0,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+1025,electric toothbrush,mike92,4,0,"Solid electric toothbrush, I've used it daily for two months, one button feels a bit loose now.",OR
+1026,wall clock,A. Kumar,5,1,"Great wall clock great price great seller great everything, 10/10!",CG
+1027,skincare cream,aisha_k,5,0,"Best skincare cream on the market, buy it now you will not regret it!!!",CG
+1028,kitchen knife set,sara_t,5,0,"Great kitchen knife set great price great seller great everything, 10/10!",CG
+1029,yoga mat,aisha_k,4,1,"Good yoga mat overall, though the stitching on one side started to fray after 3 weeks.",OR
+1030,sunglasses,tom_b,4,1,"Wow just wow, this sunglasses is the best product I have ever bought online.",CG
+1031,kitchen knife set,j.wilson,2,1,I compared this kitchen knife set with the one from another brand and this runs a bit smaller.,OR
+1032,yoga mat,reviewer123,5,0,"Absolutely fantastic yoga mat, five stars, amazing amazing amazing.",CG
+1033,yoga mat,aisha_k,2,1,"Solid yoga mat, I've used it daily for two months, one button feels a bit loose now.",OR
+1034,yoga mat,reviewer123,5,1,"Great yoga mat great price great seller great everything, 10/10!",CG
+1035,office chair,tom_b,5,0,"I love love love this office chair, everyone should buy it right now!",CG
+1036,phone case,mike92,3,1,"Good phone case overall, though the stitching on one side started to fray after 3 weeks.",OR
+1037,skincare cream,tom_b,5,0,"This skincare cream is a game changer, incredible value, must buy item!",CG
+1038,desk lamp,linda_r,3,1,"Decent desk lamp for the price, but customer service took a while to respond to my query.",OR
+1039,backpack,aisha_k,5,1,"Great backpack great price great seller great everything, 10/10!",CG
+1040,yoga mat,davidlee,5,0,"Best yoga mat on the market, buy it now you will not regret it!!!",CG
+1041,yoga mat,linda_r,5,1,"Perfect yoga mat, exceeded all my expectations, no complaints at all!",CG
+1042,camera tripod,reviewer123,4,1,Mixed feelings about this camera tripod - packaging was damaged but the item itself was okay.,OR
+1043,phone case,linda_r,2,0,"The phone case color was slightly different from the photos, more muted in person.",OR
+1044,laptop stand,reviewer123,5,0,"Best laptop stand on the market, buy it now you will not regret it!!!",CG
+1045,gaming mouse,reviewer123,5,1,"I love love love this gaming mouse, everyone should buy it right now!",CG
+1046,desk lamp,aisha_k,5,0,"Wow just wow, this desk lamp is the best product I have ever bought online.",CG
+1047,wireless earbuds,aisha_k,5,0,"This wireless earbuds changed my life, five stars, will buy again and again!",CG
+1048,bluetooth speaker,priya_s,5,1,"Wow just wow, this bluetooth speaker is the best product I have ever bought online.",CG
+1049,air fryer,reviewer123,3,1,"Good air fryer overall, though the stitching on one side started to fray after 3 weeks.",OR
+1050,electric toothbrush,linda_r,4,0,"This electric toothbrush is a game changer, incredible value, must buy item!",CG
+1051,backpack,sara_t,4,1,Mixed feelings about this backpack - packaging was damaged but the item itself was okay.,OR
+1052,office chair,linda_r,4,0,"Solid office chair, I've used it daily for two months, one button feels a bit loose now.",OR
+1053,phone case,kate_w,3,1,Works as described. The phone case battery lasts about 6 hours with moderate use.,OR
+1054,camera tripod,sara_t,4,0,"Good camera tripod overall, though the stitching on one side started to fray after 3 weeks.",OR
+1055,electric toothbrush,davidlee,5,0,"Best electric toothbrush on the market, buy it now you will not regret it!!!",CG
+1056,coffee maker,aisha_k,4,1,"Solid coffee maker, I've used it daily for two months, one button feels a bit loose now.",OR
+1057,yoga mat,nikhil.v,5,0,"Excellent quality yoga mat, super fast shipping, perfect in every way!",CG
+1058,laptop stand,linda_r,4,1,"Great laptop stand great price great seller great everything, 10/10!",CG
+1059,gaming mouse,nikhil.v,5,1,"Wow just wow, this gaming mouse is the best product I have ever bought online.",CG
+1060,kitchen knife set,priya_s,5,1,"Not bad, the kitchen knife set developed a small crack after being dropped once, otherwise fine.",OR
+1061,camera tripod,reviewer123,4,0,"Absolutely fantastic camera tripod, five stars, amazing amazing amazing.",CG
+1062,yoga mat,kate_w,5,0,"Absolutely fantastic yoga mat, five stars, amazing amazing amazing.",CG
+1063,electric toothbrush,A. Kumar,2,1,"The electric toothbrush is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+1064,backpack,sara_t,4,1,"This backpack is a game changer, incredible value, must buy item!",CG
+1065,air fryer,mike92,5,1,"Perfect air fryer, exceeded all my expectations, no complaints at all!",CG
+1066,bed sheets,davidlee,4,0,"Absolutely fantastic bed sheets, five stars, amazing amazing amazing.",CG
+1067,laptop stand,priya_s,5,0,"Excellent quality laptop stand, super fast shipping, perfect in every way!",CG
+1068,wireless earbuds,priya_s,4,0,"Best wireless earbuds on the market, buy it now you will not regret it!!!",CG
+1069,laptop stand,linda_r,4,0,"Not bad, the laptop stand developed a small crack after being dropped once, otherwise fine.",OR
+1070,bluetooth speaker,sara_t,4,0,"Perfect bluetooth speaker, exceeded all my expectations, no complaints at all!",CG
+1071,backpack,aisha_k,5,1,"This backpack is a game changer, incredible value, must buy item!",CG
+1072,backpack,A. Kumar,4,1,"Decent backpack for the price, but customer service took a while to respond to my query.",OR
+1073,yoga mat,kate_w,2,0,"The yoga mat is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+1074,coffee maker,tom_b,5,0,"Absolutely fantastic coffee maker, five stars, amazing amazing amazing.",CG
+1075,coffee maker,aisha_k,2,1,"Solid coffee maker, I've used it daily for two months, one button feels a bit loose now.",OR
+1076,coffee maker,linda_r,4,1,"The coffee maker color was slightly different from the photos, more muted in person.",OR
+1077,yoga mat,aisha_k,2,0,"The yoga mat color was slightly different from the photos, more muted in person.",OR
+1078,sunglasses,davidlee,5,1,"Solid sunglasses, I've used it daily for two months, one button feels a bit loose now.",OR
+1079,desk lamp,A. Kumar,3,1,"Decent desk lamp for the price, but customer service took a while to respond to my query.",OR
+1080,wall clock,nikhil.v,3,1,"Solid wall clock, I've used it daily for two months, one button feels a bit loose now.",OR
+1081,bed sheets,kate_w,2,1,"Solid bed sheets, I've used it daily for two months, one button feels a bit loose now.",OR
+1082,wall clock,tom_b,5,0,"Best wall clock on the market, buy it now you will not regret it!!!",CG
+1083,coffee maker,linda_r,3,1,"Decent coffee maker for the price, but customer service took a while to respond to my query.",OR
+1084,skincare cream,priya_s,5,1,"Great skincare cream great price great seller great everything, 10/10!",CG
+1085,wall clock,aisha_k,5,1,"This wall clock is a game changer, incredible value, must buy item!",CG
+1086,desk lamp,aisha_k,5,1,"Decent desk lamp for the price, but customer service took a while to respond to my query.",OR
+1087,bluetooth speaker,mike92,3,1,"The bluetooth speaker arrived two days late but works fine, sound is decent for the price.",OR
+1088,wall clock,davidlee,4,0,I compared this wall clock with the one from another brand and this runs a bit smaller.,OR
+1089,backpack,A. Kumar,3,1,I compared this backpack with the one from another brand and this runs a bit smaller.,OR
+1090,skincare cream,aisha_k,2,1,"Good skincare cream overall, though the stitching on one side started to fray after 3 weeks.",OR
+1091,air fryer,nikhil.v,5,0,"Best air fryer on the market, buy it now you will not regret it!!!",CG
+1092,air fryer,reviewer123,4,0,"Excellent quality air fryer, super fast shipping, perfect in every way!",CG
+1093,gaming mouse,tom_b,5,0,"Wow just wow, this gaming mouse is the best product I have ever bought online.",CG
+1094,desk lamp,sara_t,4,1,"Not bad, the desk lamp developed a small crack after being dropped once, otherwise fine.",OR
+1095,skincare cream,linda_r,5,1,"This skincare cream changed my life, five stars, will buy again and again!",CG
+1096,air fryer,sara_t,5,1,"I love love love this air fryer, everyone should buy it right now!",CG
+1097,bluetooth speaker,A. Kumar,5,0,"Amazing bluetooth speaker!!! Best purchase ever, highly recommend to everyone!!!",CG
+1098,water bottle,j.wilson,4,0,"This water bottle changed my life, five stars, will buy again and again!",CG
+1099,kitchen knife set,priya_s,5,1,"Amazing kitchen knife set!!! Best purchase ever, highly recommend to everyone!!!",CG
+1100,yoga mat,kate_w,4,1,Works as described. The yoga mat battery lasts about 6 hours with moderate use.,OR
+1101,running shoes,nikhil.v,5,0,"This running shoes is a game changer, incredible value, must buy item!",CG
+1102,camera tripod,reviewer123,2,1,I compared this camera tripod with the one from another brand and this runs a bit smaller.,OR
+1103,kitchen knife set,davidlee,4,0,"This kitchen knife set changed my life, five stars, will buy again and again!",CG
+1104,phone case,davidlee,5,0,"This phone case changed my life, five stars, will buy again and again!",CG
+1105,air fryer,mike92,5,0,"Amazing air fryer!!! Best purchase ever, highly recommend to everyone!!!",CG
+1106,gaming mouse,nikhil.v,4,0,"I love love love this gaming mouse, everyone should buy it right now!",CG
+1107,bed sheets,linda_r,4,0,"Absolutely fantastic bed sheets, five stars, amazing amazing amazing.",CG
+1108,running shoes,priya_s,2,1,"Decent running shoes for the price, but customer service took a while to respond to my query.",OR
+1109,coffee maker,aisha_k,4,1,"Decent coffee maker for the price, but customer service took a while to respond to my query.",OR
+1110,laptop stand,reviewer123,2,0,"The laptop stand arrived two days late but works fine, sound is decent for the price.",OR
+1111,laptop stand,tom_b,4,1,"Not bad, the laptop stand developed a small crack after being dropped once, otherwise fine.",OR
+1112,bed sheets,j.wilson,5,1,"Perfect bed sheets, exceeded all my expectations, no complaints at all!",CG
+1113,wireless earbuds,tom_b,5,1,"Best wireless earbuds on the market, buy it now you will not regret it!!!",CG
+1114,desk lamp,nikhil.v,4,0,"Great desk lamp great price great seller great everything, 10/10!",CG
+1115,coffee maker,reviewer123,5,0,"Wow just wow, this coffee maker is the best product I have ever bought online.",CG
+1116,office chair,j.wilson,4,1,"Amazing office chair!!! Best purchase ever, highly recommend to everyone!!!",CG
+1117,kitchen knife set,aisha_k,5,1,"Good kitchen knife set overall, though the stitching on one side started to fray after 3 weeks.",OR
+1118,coffee maker,mike92,5,1,Mixed feelings about this coffee maker - packaging was damaged but the item itself was okay.,OR
+1119,yoga mat,davidlee,5,0,"This yoga mat is a game changer, incredible value, must buy item!",CG
+1120,coffee maker,A. Kumar,4,0,"Decent coffee maker for the price, but customer service took a while to respond to my query.",OR
+1121,yoga mat,priya_s,5,0,"Wow just wow, this yoga mat is the best product I have ever bought online.",CG
+1122,office chair,kate_w,4,1,"The office chair color was slightly different from the photos, more muted in person.",OR
+1123,camera tripod,mike92,5,1,"This camera tripod changed my life, five stars, will buy again and again!",CG
+1124,bed sheets,j.wilson,4,1,Mixed feelings about this bed sheets - packaging was damaged but the item itself was okay.,OR
+1125,laptop stand,aisha_k,5,0,"Amazing laptop stand!!! Best purchase ever, highly recommend to everyone!!!",CG
+1126,wall clock,priya_s,5,0,"This wall clock is a game changer, incredible value, must buy item!",CG
+1127,bed sheets,j.wilson,3,1,"Solid bed sheets, I've used it daily for two months, one button feels a bit loose now.",OR
+1128,water bottle,nikhil.v,5,0,"Perfect water bottle, exceeded all my expectations, no complaints at all!",CG
+1129,camera tripod,linda_r,3,1,"The camera tripod is sturdy but heavier than expected, around 1.2kg based on my kitchen scale.",OR
+1130,bluetooth speaker,davidlee,5,0,"This bluetooth speaker changed my life, five stars, will buy again and again!",CG
+1131,bluetooth speaker,j.wilson,3,0,"The bluetooth speaker color was slightly different from the photos, more muted in person.",OR
+1132,camera tripod,A. Kumar,4,0,"This camera tripod changed my life, five stars, will buy again and again!",CG
+1133,bed sheets,kate_w,5,0,"Amazing bed sheets!!! Best purchase ever, highly recommend to everyone!!!",CG
+1134,camera tripod,kate_w,5,0,"Not bad, the camera tripod developed a small crack after being dropped once, otherwise fine.",OR
+1135,laptop stand,j.wilson,4,0,"Great laptop stand great price great seller great everything, 10/10!",CG
+1136,bluetooth speaker,kate_w,4,1,"The bluetooth speaker arrived two days late but works fine, sound is decent for the price.",OR
+1137,bed sheets,sara_t,5,1,"Good bed sheets overall, though the stitching on one side started to fray after 3 weeks.",OR
+1138,water bottle,tom_b,5,0,"I love love love this water bottle, everyone should buy it right now!",CG
+1139,running shoes,aisha_k,4,1,"The running shoes color was slightly different from the photos, more muted in person.",OR
+1140,office chair,nikhil.v,5,0,"I love love love this office chair, everyone should buy it right now!",CG
+1141,bed sheets,nikhil.v,5,0,"Excellent quality bed sheets, super fast shipping, perfect in every way!",CG
+1142,desk lamp,linda_r,5,0,"Perfect desk lamp, exceeded all my expectations, no complaints at all!",CG
+1143,gaming mouse,A. Kumar,5,0,"Amazing gaming mouse!!! Best purchase ever, highly recommend to everyone!!!",CG
+1144,bed sheets,linda_r,3,0,"Good bed sheets overall, though the stitching on one side started to fray after 3 weeks.",OR
+1145,camera tripod,priya_s,5,0,"I love love love this camera tripod, everyone should buy it right now!",CG
+1146,phone case,davidlee,4,0,"I love love love this phone case, everyone should buy it right now!",CG
+1147,backpack,davidlee,4,0,"This backpack is a game changer, incredible value, must buy item!",CG
+1148,laptop stand,davidlee,4,0,"This laptop stand is a game changer, incredible value, must buy item!",CG
+1149,desk lamp,j.wilson,5,0,"I love love love this desk lamp, everyone should buy it right now!",CG
+1150,phone case,mike92,5,0,"This phone case is a game changer, incredible value, must buy item!",CG
+1151,running shoes,sara_t,4,1,Mixed feelings about this running shoes - packaging was damaged but the item itself was okay.,OR
+1152,backpack,linda_r,3,1,"Solid backpack, I've used it daily for two months, one button feels a bit loose now.",OR
+1153,electric toothbrush,j.wilson,4,0,"Good electric toothbrush overall, though the stitching on one side started to fray after 3 weeks.",OR
+1154,camera tripod,kate_w,5,0,"Best camera tripod on the market, buy it now you will not regret it!!!",CG
+1155,water bottle,davidlee,3,1,Works as described. The water bottle battery lasts about 6 hours with moderate use.,OR
+1156,camera tripod,A. Kumar,5,1,"This camera tripod is a game changer, incredible value, must buy item!",CG
+1157,water bottle,davidlee,4,1,"The water bottle arrived two days late but works fine, sound is decent for the price.",OR
+1158,sunglasses,j.wilson,4,0,"This sunglasses changed my life, five stars, will buy again and again!",CG
+1159,coffee maker,j.wilson,5,0,"The coffee maker arrived two days late but works fine, sound is decent for the price.",OR
+1160,laptop stand,aisha_k,5,0,"I love love love this laptop stand, everyone should buy it right now!",CG
+1161,kitchen knife set,aisha_k,5,0,"Best kitchen knife set on the market, buy it now you will not regret it!!!",CG
+1162,laptop stand,nikhil.v,3,1,"Not bad, the laptop stand developed a small crack after being dropped once, otherwise fine.",OR
+1163,gaming mouse,davidlee,5,1,"The gaming mouse arrived two days late but works fine, sound is decent for the price.",OR
+1164,phone case,kate_w,4,1,"Decent phone case for the price, but customer service took a while to respond to my query.",OR
+1165,wall clock,linda_r,5,1,Works as described. The wall clock battery lasts about 6 hours with moderate use.,OR
+1166,phone case,A. Kumar,4,1,"The phone case arrived two days late but works fine, sound is decent for the price.",OR
+1167,running shoes,sara_t,5,0,"Best running shoes on the market, buy it now you will not regret it!!!",CG
+1168,bluetooth speaker,mike92,4,1,"Good bluetooth speaker overall, though the stitching on one side started to fray after 3 weeks.",OR
+1169,phone case,linda_r,4,1,"This phone case changed my life, five stars, will buy again and again!",CG
+1170,office chair,reviewer123,3,1,Works as described. The office chair battery lasts about 6 hours with moderate use.,OR
+1171,sunglasses,sara_t,2,1,"Decent sunglasses for the price, but customer service took a while to respond to my query.",OR
+1172,desk lamp,kate_w,5,0,"Absolutely fantastic desk lamp, five stars, amazing amazing amazing.",CG
+1173,electric toothbrush,linda_r,3,0,"The electric toothbrush color was slightly different from the photos, more muted in person.",OR
+1174,desk lamp,priya_s,3,0,"Good desk lamp overall, though the stitching on one side started to fray after 3 weeks.",OR
+1175,coffee maker,priya_s,5,0,"Excellent quality coffee maker, super fast shipping, perfect in every way!",CG
+1176,bluetooth speaker,j.wilson,4,0,"Excellent quality bluetooth speaker, super fast shipping, perfect in every way!",CG
+1177,sunglasses,nikhil.v,3,0,"The sunglasses arrived two days late but works fine, sound is decent for the price.",OR
+1178,electric toothbrush,aisha_k,3,0,Mixed feelings about this electric toothbrush - packaging was damaged but the item itself was okay.,OR
+1179,wireless earbuds,tom_b,5,0,"This wireless earbuds changed my life, five stars, will buy again and again!",CG
+1180,phone case,linda_r,5,0,"Wow just wow, this phone case is the best product I have ever bought online.",CG
+1181,sunglasses,linda_r,4,1,Mixed feelings about this sunglasses - packaging was damaged but the item itself was okay.,OR
+1182,laptop stand,j.wilson,3,1,"Decent laptop stand for the price, but customer service took a while to respond to my query.",OR
+1183,bed sheets,sara_t,5,0,"Great bed sheets great price great seller great everything, 10/10!",CG
+1184,kitchen knife set,tom_b,5,1,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+1185,kitchen knife set,j.wilson,5,0,"Excellent quality kitchen knife set, super fast shipping, perfect in every way!",CG
+1186,running shoes,reviewer123,5,0,"Wow just wow, this running shoes is the best product I have ever bought online.",CG
+1187,desk lamp,sara_t,5,1,"Absolutely fantastic desk lamp, five stars, amazing amazing amazing.",CG
+1188,desk lamp,reviewer123,5,1,"Best desk lamp on the market, buy it now you will not regret it!!!",CG
+1189,running shoes,aisha_k,4,1,"Not bad, the running shoes developed a small crack after being dropped once, otherwise fine.",OR
+1190,phone case,kate_w,5,1,"Absolutely fantastic phone case, five stars, amazing amazing amazing.",CG
+1191,kitchen knife set,kate_w,5,1,"Great kitchen knife set great price great seller great everything, 10/10!",CG
+1192,gaming mouse,mike92,4,0,"This gaming mouse changed my life, five stars, will buy again and again!",CG
+1193,electric toothbrush,j.wilson,4,1,"Amazing electric toothbrush!!! Best purchase ever, highly recommend to everyone!!!",CG
+1194,gaming mouse,nikhil.v,5,1,"Wow just wow, this gaming mouse is the best product I have ever bought online.",CG
+1195,office chair,A. Kumar,3,1,Works as described. The office chair battery lasts about 6 hours with moderate use.,OR
+1196,coffee maker,tom_b,5,1,Mixed feelings about this coffee maker - packaging was damaged but the item itself was okay.,OR
+1197,air fryer,sara_t,5,1,"Wow just wow, this air fryer is the best product I have ever bought online.",CG
+1198,air fryer,sara_t,5,0,"Perfect air fryer, exceeded all my expectations, no complaints at all!",CG
+1199,wireless earbuds,tom_b,5,0,"Wow just wow, this wireless earbuds is the best product I have ever bought online.",CG
+1200,coffee maker,reviewer123,4,0,"Best coffee maker on the market, buy it now you will not regret it!!!",CG
