@@ -108,4 +108,4 @@ REST API: `http://127.0.0.1:8000/api/reviews/`
 ## Contact
 
 - Instagram: [@sharma_g5911](https://instagram.com/sharma_g5911)
-- Email: madhav06060@gmail.com
+- Email: madhav06060@gmail.com    
