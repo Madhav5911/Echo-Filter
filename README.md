@@ -1,111 +1,39 @@
-# Echo Filter 🕵️
-### Fake Review Detection App — Python / AI-ML / SQL / Flask / Streamlit / Django / CSS
+# EchoFilter
 
-Echo Filter is a fake-product-review detector that classifies a review as **FAKE** (computer-generated) or **GENUINE** using a TF-IDF + Logistic Regression machine learning model.
+EchoFilter is a Flask web app that helps users assess whether marketplace review text looks **fake** or **genuine**. It supports Amazon, Flipkart, and Myntra as source labels, without scraping their websites.
 
-The project includes:
-- A Python ML pipeline to generate a review dataset and train a classifier.
-- A Flask API and landing page.
-- A Streamlit interactive UI for prediction and support.
-- A Django backend with REST API and admin interface.
-- An SQLite database store for review records.
+> Predictions are model estimates, not proof of fraud. The baseline model is for education and prototyping; train it on a larger, carefully labelled e-commerce dataset before any real decision-making use.
 
-## Project structure
+## Features
 
-```
-FAKE REVIEW DETECTION/
-├── data/
-│   ├── generate_dataset.py   # builds and samples the dataset
-│   └── reviews.csv           # generated review dataset
-├── ml/
-│   ├── train_model.py        # trains ML model and populates the database
-│   └── model.pkl             # trained model file (generated)
-├── flask_app/
-│   ├── app.py                # Flask API + landing page
-│   └── templates/index.html  # Flask UI template
-├── streamlit_app/
-│   ├── app.py                # Streamlit app launcher
-│   └── pages/
-│       ├── 1_Home.py          # review detection page
-│       └── 2_Support.py       # about/support page
-├── django_backend/
-│   ├── manage.py
-│   ├── echofilter/            # Django project settings and config
-│   └── api/                   # review model, serializers, API views
-├── static/style.css           # shared styling
-├── requirements.txt          # Python dependencies
-└── echofilter.db              # SQLite database (generated)
-```
+- Registration, sign-in, logout, and per-user analysis history
+- One-review prediction form with platform, product, URL, and rating metadata
+- CSV batch imports with Excel (`.xlsx`) export
+- TF-IDF + Logistic Regression baseline with a saved model bundle
+- Explainable signals for generic promotion, repeated wording, excessive punctuation/capitalization, and very short text
 
 ## Setup
 
-1. Open the `FAKE REVIEW DETECTION` folder in VS Code.
-2. Create and activate a virtual environment:
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-3. Install dependencies:
-
-```bash
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-```
-
-4. Generate or refresh the dataset:
-
-```bash
-python data/generate_dataset.py
-```
-
-5. Train the ML model and populate the database:
-
-```bash
-python ml/train_model.py
-```
-
-## Run the app
-
-### Flask API
-
-```bash
-cd flask_app
+python train_model.py
 python app.py
 ```
 
-Open `http://127.0.0.1:5000` in your browser.
+Open `http://127.0.0.1:5000`, create an account, and start a review check. Set a non-default `SECRET_KEY` environment variable before deployment.
 
-### Streamlit UI
+## CSV format
 
-```bash
-streamlit run streamlit_app/app.py
+`review_text` is required. `platform`, `product_name`, `rating`, and `review_date` are optional. See `data/sample_reviews.csv`.
+
+## Model and data
+
+`train_model.py` trains and evaluates a versioned TF-IDF/Logistic Regression model, writing `models/review_classifier.joblib` and `models/evaluation_report.json`. The included `data/training_reviews.csv` is a compact demonstration corpus so the project works offline. Replace it with a suitably licensed public, labelled review dataset following `docs/dataset.md` before relying on accuracy figures.
+
+## Tests
+
+```powershell
+python -m unittest discover -s tests -v
 ```
-
-The Streamlit app includes:
-- **Home** — paste a review and get a FAKE / GENUINE prediction.
-- **Support** — project information and contact details.
-
-### Django backend (optional)
-
-```bash
-cd django_backend
-python manage.py migrate
-python manage.py load_reviews
-python manage.py createsuperuser
-python manage.py runserver
-```
-
-Admin panel: `http://127.0.0.1:8000/admin`
-REST API: `http://127.0.0.1:8000/api/reviews/`
-
-## Notes
-
-- The bundled `data/reviews.csv` is a generated dataset that allows the pipeline to run end-to-end.
-- If you want to use a real Kaggle dataset, add it under `data/` and update the generator script accordingly.
-- To switch from SQLite to another database, modify `DATABASES` in `django_backend/echofilter/settings.py`.
-
-## Contact
-
-- Instagram: [@sharma_g5911](https://instagram.com/sharma_g5911)
-- Email: madhav06060@gmail.com

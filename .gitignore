@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+instance/
+models/*.joblib
+models/*.json
+ml/model.pkl
+*.sqlite3
